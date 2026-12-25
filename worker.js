@@ -32,7 +32,8 @@ export default {
       return reply({ answer });
     } catch (error) {
       console.error(error);
-      return reply({ error: "AI teď neodpovídá, zkus to později." }, 500);
+      // DOČASNĚ: ukazuje skutečnou chybu, po opravě vrať obecnou hlášku
+      return reply({ error: `Chyba AI: ${error.message}` }, 500);
     }
   }
 };
