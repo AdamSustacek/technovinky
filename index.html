@@ -181,7 +181,9 @@ const SEED = [
   "cs": 1
  }
 ];
-const BORING = ["sleva", "slevy", "slevě", "akce", "výprodej", "soutěž", "kupón", "black friday", "deal", " off", "sale"];
+const BORING = ["sleva", "slevy", "slevě", "slevu", "akce", "akci", "výprodej", "soutěž", "kupón", "black friday", "deal", "deals", "off", "sale"];
+// Hledá jen celá slova, aby „akce“ nevyřadila „reakce“ a „deal“ slovo „ideal“
+const BORING_REGEX = new RegExp(`(?<![\\p{L}\\p{N}])(?:${BORING.join("|")})(?![\\p{L}\\p{N}])`, "iu");
 const NEWS_SHOWN = 12;
 const REFRESH_MINUTES = 30;
 const STORE = "technovinky";
@@ -309,8 +311,7 @@ async function readFeed(url) {
 function rank(articles, patterns) {
   const models = new Map();
   for (const article of articles) {
-    const title = article.title.toLowerCase();
-    if (BORING.some((word) => title.includes(word))) continue;
+    if (BORING_REGEX.test(article.title)) continue;
     const found = new Map();
     for (const pattern of patterns) {
       const regex = new RegExp(`(?<![\\p{L}\\p{N}_])(?:${pattern})(?![\\p{L}\\p{N}_])`, "giu");
@@ -341,7 +342,7 @@ function show(articles) {
   for (const a of articles) (months[a.date.slice(0, 7)] ||= []).push(a);
   data = { months: {} };
   for (const [key, list] of Object.entries(months)) {
-    const news = [...list].filter((a) => !BORING.some((w) => a.title.toLowerCase().includes(w)))
+    const news = [...list].filter((a) => !BORING_REGEX.test(a.title))
       .sort((a, b) => (b.cs - a.cs) || b.date.localeCompare(a.date));
     data.months[key] = { phones: rank(list, PHONES), laptops: rank(list, LAPTOPS), news };
   }
@@ -407,7 +408,14 @@ $("ask").addEventListener("submit", async (event) => {
     const response = await fetch(BOT_URL, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ question, product: $("product").value }),
+      body: JSON.stringify({
+        question,
+        product: $("product").value,
+        headlines: (data.months[$("month").value]?.news || [])
+          .filter((n) => n.title.toLowerCase().includes($("product").value.toLowerCase()))
+          .slice(0, 8)
+          .map((n) => `${n.title} – ${n.summary}`)
+      }),
       signal: AbortSignal.timeout(45000)
     });
     const result = await response.json();
