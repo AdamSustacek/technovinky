@@ -16,6 +16,7 @@ export default {
     const reply = (body, status = 200) => Response.json(body, { status, headers });
     if (request.method === "OPTIONS") return new Response(null, { headers });
     if (request.method !== "POST") return reply({ error: "Jen POST" }, 405);
+    if (!env.GEMINI_KEY) return reply({ error: "V Cloudflare zatím chybí klíč GEMINI_KEY." }, 503);
 
     let question, product;
     try {
