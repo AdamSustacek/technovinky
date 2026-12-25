@@ -4,32 +4,423 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TechnoVinky – technika měsíce</title>
-  <link rel="stylesheet" href="style.css">
+  <style>
+/* Barvy */
+:root { --bg:#0b0d17; --card:#151929; --line:#262c45; --text:#eef0fb; --muted:#969cbb; --accent:#7c8cff; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: radial-gradient(900px 500px at 50% -150px, #2b2f6b, transparent), var(--bg);
+  color: var(--text); font: 16px/1.55 system-ui, sans-serif; min-height: 100vh;
+}
+main, footer { max-width: 1040px; margin: 0 auto; padding: 0 16px; }
+a { color: inherit; text-decoration: none; }
+
+/* Hlavička */
+.hero { text-align: center; padding: 48px 16px 32px; }
+.hero h1 { font-size: clamp(2.4rem, 9vw, 4rem); letter-spacing: -.03em; }
+.hero h1 span { background: linear-gradient(90deg, #7c8cff, #4fe3c1); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.hero p { color: var(--muted); margin-bottom: 20px; }
+select { background: var(--card); color: var(--text); border: 1px solid var(--line); border-radius: 999px; padding: 9px 18px; font: inherit; }
+.notice { text-align: center; color: var(--muted); margin-bottom: 16px; }
+.notice:empty { display: none; }
+
+/* Vítězové */
+.winners { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
+.winner-card { border-radius: 22px; padding: 24px; overflow-wrap: anywhere; box-shadow: 0 16px 40px #0006; }
+.phone  { background: linear-gradient(145deg, #3b3f9e, #1b1e3d); }
+.laptop { background: linear-gradient(145deg, #12685f, #132b33); }
+.label { text-transform: uppercase; letter-spacing: .1em; font-size: .75rem; opacity: .8; }
+.name { font-size: 1.9rem; font-weight: 800; line-height: 1.2; margin: 10px 0 4px; }
+.badge { display: inline-block; background: #ffffff22; border-radius: 999px; padding: 3px 12px; font-size: .85rem; }
+.links a { display: block; font-size: .9rem; margin-top: 10px; opacity: .9; }
+.links a:hover { text-decoration: underline; }
+.runners { list-style: none; margin-top: 18px; border-top: 1px solid #ffffff2e; }
+.runners li { display: flex; justify-content: space-between; gap: 12px; padding-top: 8px; }
+
+/* Novinky */
+h2 { margin: 40px 0 16px; }
+.grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+.news { display: flex; flex-direction: column; gap: 10px; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; overflow-wrap: anywhere; transition: transform .2s, border-color .2s; }
+.news:hover { transform: translateY(-4px); border-color: var(--accent); }
+.news h3 { font-size: 1.05rem; line-height: 1.35; }
+.news p { color: var(--muted); font-size: .92rem; flex: 1; }
+.meta { color: var(--accent); font-size: .8rem; }
+
+footer { color: var(--muted); font-size: .85rem; padding-top: 40px; padding-bottom: 40px; text-align: center; }
+details { margin-top: 10px; }
+ul { list-style: none; }
+
+/* AI poradce */
+.bot { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 20px; margin-top: 24px; }
+.bot h2 { margin: 0 0 12px; }
+.bot form { display: flex; flex-wrap: wrap; gap: 10px; }
+.bot select, .bot input, .bot button { font: inherit; border-radius: 12px; border: 1px solid var(--line); padding: 10px 14px; background: var(--bg); color: var(--text); }
+.bot input { flex: 1 1 220px; }
+.bot button { background: var(--accent); border: 0; font-weight: 700; cursor: pointer; }
+#chat p { margin-bottom: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
+#chat .me { color: var(--accent); }
+  </style>
 </head>
 <body>
-  <header>
+  <header class="hero">
     <h1>Techno<span>Vinky</span></h1>
-    <label>Měsíc <select id="month"></select></label>
+    <p>Co letí ve světě techniky. Aktualizuje se samo při každém otevření.</p>
+    <select id="month" aria-label="Měsíc"></select>
   </header>
 
   <main>
-    <p id="status">Načítám…</p>
+    <p id="status" class="notice">Načítám…</p>
 
-    <h2>Vítězové měsíce</h2>
     <div class="winners">
-      <section id="phones" class="card"></section>
-      <section id="laptops" class="card"></section>
+      <section id="phones" class="winner-card phone"></section>
+      <section id="laptops" class="winner-card laptop"></section>
     </div>
+
+    <section class="bot">
+      <h2>🤖 Zeptej se AI</h2>
+      <div id="chat"></div>
+      <form id="ask">
+        <select id="product" aria-label="Produkt"></select>
+        <input id="question" maxlength="500" placeholder="Na co se chceš zeptat?" required>
+        <button>Odeslat</button>
+      </form>
+      <p class="meta">AI se může mýlit. Cenu a parametry si ověř u výrobce.</p>
+    </section>
 
     <h2>Zajímavá technika</h2>
     <div id="news" class="grid"></div>
   </main>
 
   <footer>
-    <p>Body vycházejí ze známek redakčních recenzí (0–100). Zařízení s více recenzemi má větší váhu.</p>
+    <p>Vítěz je zařízení, o kterém v daném měsíci píše nejvíc sledovaných webů.</p>
     <p id="updated"></p>
+    <details>
+      <summary>Stav zdrojů</summary>
+      <ul id="sources"></ul>
+    </details>
   </footer>
 
-  <script src="app.js"></script>
+  <script>
+/* ===== NASTAVENÍ ===== */
+const FEEDS = [
+  { name: "Živě.cz",   url: "https://www.zive.cz/rss", cs: true },
+  { name: "Cnews.cz",  url: "https://www.cnews.cz/feed/", cs: true },
+  { name: "The Verge", url: "https://www.theverge.com/rss/tech/index.xml" },
+  { name: "Engadget",  url: "https://www.engadget.com/rss.xml" },
+  { name: "TechRadar", url: "https://www.techradar.com/feeds/tag/phones" },
+  { name: "TechRadar", url: "https://www.techradar.com/feeds/tag/computing" }
+];
+const PHONES = ["Motorola Signature(?: \\d{2})?", "iPhone (?:Air|\\d{1,2}e?(?: Pro Max| Pro| Plus)?)", "Galaxy S\\d{2}(?: Ultra| Edge| FE|\\+)?", "Galaxy Z (?:Fold|Flip|TriFold) ?\\d*(?: FE)?", "Galaxy A\\d{2}", "Pixel \\d{1,2}a?(?: Pro XL| Pro Fold| Pro)?", "Xiaomi \\d{2}(?:T)?(?: Ultra| Pro)?", "Redmi Note \\d{2}(?: Pro\\+| Pro)?", "Poco [FXM]\\d(?: Ultra| Pro)?", "OnePlus (?:Open|Nord \\d|\\d{2}[RT]?)", "Honor (?:Magic ?[V\\d]\\d?(?: Pro)?|\\d{3}(?: Pro)?)", "Motorola (?:Razr|Edge)(?: \\d{2})?(?: Ultra| Pro)?", "Nothing Phone(?: \\(\\d[a-z]?\\)| \\d[a-z]?)?", "Xperia \\d{1,2}(?: [IVX]+)?"];
+const LAPTOPS = ["EliteBook(?: X)?", "MacBook (?:Air|Pro|Neo)", "ThinkPad [XTP]\\d+(?: Carbon)?", "(?:Dell )?XPS \\d{2}", "Zenbook(?: [SA]?\\d{2}| Duo)?", "Vivobook(?: S?\\d{2})?", "ROG Zephyrus(?: G\\d{2})?", "Legion (?:Pro )?\\d[i]?", "Yoga (?:Slim |Pro |Book )?\\d[ix]?", "Swift (?:Go |Edge )?\\d{1,2}", "OmniBook(?: Ultra| X| \\d)?", "Surface Laptop(?: \\d)?", "Framework Laptop(?: \\d{2})?"];
+// Zprávy vložené přímo v souboru, aby stránka nebyla nikdy prázdná (stav k 25. 12. 2026)
+const SEED = [
+ {
+  "source": "Droid Life",
+  "date": "2026-12-24T12:00:00.000Z",
+  "title": "Nothing láká na Phone (4c): Nothing Phone (4c) dorazí 28. prosince",
+  "summary": "Výrobce ukázal nový výrazný design.",
+  "link": "https://www.droid-life.com/2026/12/24/nothing-teased-a-new-phone-and-its-bold-new-design/",
+  "cs": 1
+ },
+ {
+  "source": "Gizmochina",
+  "date": "2026-12-04T12:00:00.000Z",
+  "title": "Motorola Signature 27 míří do Indie",
+  "summary": "Vlajková loď se 6,78\" AMOLED displejem.",
+  "link": "https://www.gizmochina.com/2026/12/04/top-5-upcoming-smartphone-launches-in-december-2026/",
+  "cs": 1
+ },
+ {
+  "source": "True-Tech",
+  "date": "2026-12-04T12:00:00.000Z",
+  "title": "Motorola Signature 27 a další prosincové telefony",
+  "summary": "Přehled telefonů chystaných na prosinec.",
+  "link": "https://true-tech.net/list-of-smartphones-launching-in-december-2026/",
+  "cs": 1
+ },
+ {
+  "source": "Xiaomiui",
+  "date": "2026-12-02T12:00:00.000Z",
+  "title": "Motorola Signature 27: co v prosinci koupit a co ne",
+  "summary": "Pohled na prosincové novinky.",
+  "link": "https://xiaomiui.net/december-2026-tech-launches-motorola-oneplus-iqoo-xiaomi-75490/",
+  "cs": 1
+ },
+ {
+  "source": "Digital Trends",
+  "date": "2026-12-19T12:00:00.000Z",
+  "title": "HP poodhalilo nové notebooky EliteBook X",
+  "summary": "Firemní notebooky s novými procesory Intel a AMD.",
+  "link": "https://www.digitaltrends.com/computing/hp-elitebook-x-zbook-ultra-intel-core-ultra-series-4-amd-ryzen-ai-500/",
+  "cs": 1
+ },
+ {
+  "source": "Tom's Hardware",
+  "date": "2026-12-10T12:00:00.000Z",
+  "title": "HP EliteBook X G3 přijde s AMD i Intel v roce 2027",
+  "summary": "HP potvrdilo termín mobilních procesorů Zen 6.",
+  "link": "https://www.tomshardware.com/pc-components/cpus/hp-confirms-next-gen-amd-zen-6-mobile-processors-will-arrive-by-summer-next-year-elitebook-x-g3-launches-with-amd-and-intel-nova-lake-in-2027",
+  "cs": 1
+ },
+ {
+  "source": "TechPowerUp",
+  "date": "2026-12-21T12:00:00.000Z",
+  "title": "Asus ukázal první záběr na nový ROG Zephyrus",
+  "summary": "Nové herní notebooky se představí na CES 2027.",
+  "link": "https://www.techpowerup.com/356025/asus-shows-first-glimpse-of-new-rog-zephyrus-laptops-for-ces-2027",
+  "cs": 1
+ },
+ {
+  "source": "Živě.cz",
+  "date": "2026-12-21T12:00:00.000Z",
+  "title": "Bluetooth 7.0 slibuje rychlejší přenosy a bezztrátový zvuk",
+  "summary": "Nejlepší funkce ale budou vyžadovat nové čipy.",
+  "link": "https://www.zive.cz/technologie/sc-249/default.aspx",
+  "cs": 1
+ }
+];
+const BORING = ["sleva", "slevy", "slevě", "akce", "výprodej", "soutěž", "kupón", "black friday", "deal", " off", "sale"];
+const NEWS_SHOWN = 12;
+const REFRESH_MINUTES = 30;
+const STORE = "technovinky";
+
+const $ = (id) => document.getElementById(id);
+let data = { months: {} };
+
+/* ===== ZOBRAZENÍ ===== */
+// Vytvoří element (text se vkládá bezpečně, ne jako HTML)
+function el(tag, text, className) {
+  const node = document.createElement(tag);
+  if (text !== undefined) node.textContent = text;
+  if (className) node.className = className;
+  return node;
+}
+
+function link(text, url, className) {
+  const a = el("a", text, className);
+  if (/^https?:\/\//.test(url)) a.href = url;
+  a.target = "_blank";
+  a.rel = "noopener";
+  return a;
+}
+
+function renderWinner(id, label, ranking = []) {
+  const box = $(id);
+  box.replaceChildren(el("div", label, "label"));
+  if (!ranking.length) {
+    box.append(el("p", "Zatím se o žádném modelu nepsalo."));
+    return;
+  }
+  const [first, ...rest] = ranking;
+  const links = el("div", undefined, "links");
+  first.links.forEach((l) => links.append(link(`→ ${l.title} (${l.source})`, l.link)));
+  box.append(el("div", first.name, "name"),
+             el("span", `zmínky: ${first.count} · weby: ${first.sources}`, "badge"), links);
+  const list = el("ol", undefined, "runners");
+  rest.forEach((item, i) => {
+    const row = el("li");
+    row.append(link(`${i + 2}. ${item.name}`, item.links[0].link), el("span", `${item.points} b.`));
+    list.append(row);
+  });
+  box.append(list);
+}
+
+function renderNews(news = []) {
+  const cards = news.slice(0, NEWS_SHOWN).map((n) => {
+    const card = link(undefined, n.link, "news");
+    const date = new Date(n.date).toLocaleDateString("cs-CZ");
+    card.append(el("div", `${n.source} · ${date}`, "meta"), el("h3", n.title), el("p", n.summary));
+    return card;
+  });
+  $("news").replaceChildren(...(cards.length ? cards : [el("p", "Zatím nic.")]));
+}
+
+function monthName(key) {
+  const [year, month] = key.split("-");
+  return new Date(year, month - 1).toLocaleDateString("cs-CZ", { month: "long", year: "numeric" });
+}
+
+function render() {
+  const month = data.months[$("month").value] || {};
+  renderWinner("phones", "📱 Telefon měsíce", month.phones);
+  renderWinner("laptops", "💻 Notebook měsíce", month.laptops);
+  renderNews(month.news);
+  fillProducts();
+}
+
+/* ===== STAHOVÁNÍ ===== */
+async function get(url) {
+  const response = await fetch(url, { signal: AbortSignal.timeout(15000) });
+  if (!response.ok) throw new Error(response.status);
+  return response;
+}
+
+function plain(text) {
+  const doc = new DOMParser().parseFromString(text || "", "text/html");
+  const clean = doc.body.textContent.replace(/\s+/g, " ").trim();
+  return clean.length > 160 ? clean.slice(0, 160) + "…" : clean;
+}
+
+function parseXml(text) {
+  const doc = new DOMParser().parseFromString(text.trim(), "text/xml");
+  return [...doc.querySelectorAll("item, entry")].map((node) => {
+    const value = (...tags) => {
+      for (const tag of tags) {
+        const found = node.getElementsByTagName(tag)[0];
+        if (found && found.textContent.trim()) return found.textContent.trim();
+      }
+      return "";
+    };
+    const atom = node.querySelector("link[href]");
+    return {
+      title: value("title"),
+      link: value("link") || (atom ? atom.getAttribute("href") : ""),
+      summary: value("description", "summary"),
+      date: value("pubDate", "published", "updated")
+    };
+  });
+}
+
+// Prohlížeč cizí kanály přímo nepustí, proto se zkouší i dvě bezplatné mezislužby
+async function readFeed(url) {
+  const u = encodeURIComponent(url);
+  const ways = [
+    async () => parseXml(await (await get(`https://api.allorigins.win/raw?url=${u}`)).text()),
+    async () => (await (await get(`https://api.rss2json.com/v1/api.json?rss_url=${u}`)).json())
+      .items.map((i) => ({ title: i.title, link: i.link, summary: i.description, date: i.pubDate.replace(" ", "T") + "Z" })),
+    async () => parseXml(await (await get(url)).text())
+  ];
+  for (const way of ways) {
+    try {
+      const items = (await way())
+        .filter((i) => i.title && /^https?:\/\//.test(i.link) && !isNaN(new Date(i.date)))
+        .map((i) => ({ title: plain(i.title), link: i.link, summary: plain(i.summary), date: new Date(i.date).toISOString() }));
+      if (items.length) return items;
+    } catch (error) {
+      console.warn(url, error);
+    }
+  }
+  throw new Error("nedostupné");
+}
+
+/* ===== VÝPOČET ===== */
+function rank(articles, patterns) {
+  const models = new Map();
+  for (const article of articles) {
+    const title = article.title.toLowerCase();
+    if (BORING.some((word) => title.includes(word))) continue;
+    const found = new Map();
+    for (const pattern of patterns) {
+      const regex = new RegExp(`(?<![\\p{L}\\p{N}_])(?:${pattern})(?![\\p{L}\\p{N}_])`, "giu");
+      for (const match of article.title.matchAll(regex)) found.set(match[0].trim().toLowerCase(), match[0].trim());
+    }
+    for (const [key, name] of found) {
+      if (!models.has(key)) models.set(key, { name, articles: [] });
+      models.get(key).articles.push(article);
+    }
+  }
+  return [...models.values()].map(({ name, articles }) => {
+    const sources = new Set(articles.map((a) => a.source)).size;
+    const newest = [...articles].sort((a, b) => b.date.localeCompare(a.date));
+    return { name, sources, count: articles.length, points: sources * 3 + articles.length, links: newest.slice(0, 3) };
+  }).sort((a, b) => b.points - a.points).slice(0, 5);
+}
+
+/* ===== ULOŽENÍ V PROHLÍŽEČI (archiv měsíců) ===== */
+function loadStored() {
+  try { return JSON.parse(localStorage.getItem(STORE)) || []; } catch { return []; }
+}
+function save(articles) {
+  try { localStorage.setItem(STORE, JSON.stringify(articles.slice(0, 1500))); } catch {}
+}
+
+function show(articles) {
+  const months = {};
+  for (const a of articles) (months[a.date.slice(0, 7)] ||= []).push(a);
+  data = { months: {} };
+  for (const [key, list] of Object.entries(months)) {
+    const news = [...list].filter((a) => !BORING.some((w) => a.title.toLowerCase().includes(w)))
+      .sort((a, b) => (b.cs - a.cs) || b.date.localeCompare(a.date));
+    data.months[key] = { phones: rank(list, PHONES), laptops: rank(list, LAPTOPS), news };
+  }
+  const selected = $("month").value;
+  const keys = Object.keys(data.months).sort().reverse();
+  $("month").replaceChildren(...keys.map((key) => new Option(monthName(key), key)));
+  if (keys.includes(selected)) $("month").value = selected;
+  render();
+}
+
+async function load() {
+  const articles = new Map([...SEED, ...loadStored()].map((a) => [a.link, a]));
+  show([...articles.values()]);   // obsah je vidět hned
+  $("status").textContent = "Stahuji novinky…";
+  $("sources").replaceChildren();
+
+  const results = await Promise.all(FEEDS.map(async (feed) => {
+    try {
+      const items = await readFeed(feed.url);
+      items.forEach((i) => articles.set(i.link, { ...i, source: feed.name, cs: feed.cs ? 1 : 0 }));
+      $("sources").append(el("li", `✅ ${feed.name}: ${items.length} článků`));
+      return true;
+    } catch {
+      $("sources").append(el("li", `❌ ${feed.name}: nedostupné`));
+      return false;
+    }
+  }));
+
+  const all = [...articles.values()].sort((a, b) => b.date.localeCompare(a.date));
+  save(all);
+  show(all);
+  const ok = results.some(Boolean);
+  $("status").textContent = ok ? "" : "Nové zprávy se teď nepodařilo stáhnout, zobrazují se uložené.";
+  if (ok) $("updated").textContent = `Naposledy aktualizováno: ${new Date().toLocaleString("cs-CZ")}`;
+}
+
+
+/* ===== AI PORADCE ===== */
+// Sem vlož adresu svého Cloudflare Workeru (ne API klíč!)
+const BOT_URL = "";
+
+// Nabídka produktů podle vybraného měsíce
+function fillProducts() {
+  const month = data.months[$("month").value] || {};
+  const names = [...(month.phones || []), ...(month.laptops || [])].map((m) => m.name);
+  const selected = $("product").value;
+  $("product").replaceChildren(...names.map((n) => new Option(n, n)), new Option("Jiný / obecná otázka", ""));
+  if (names.includes(selected)) $("product").value = selected;
+}
+
+$("ask").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  const question = $("question").value.trim();
+  if (!question) return;
+  const button = event.target.querySelector("button");
+  $("chat").append(el("p", question, "me"));
+  const answer = el("p", "Přemýšlím…");
+  $("chat").append(answer);
+  $("question").value = "";
+  button.disabled = true;
+  try {
+    if (!BOT_URL) throw new Error("AI ještě není nastavená (chybí adresa Workeru).");
+    const response = await fetch(BOT_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ question, product: $("product").value }),
+      signal: AbortSignal.timeout(45000)
+    });
+    const result = await response.json();
+    if (!response.ok) throw new Error(result.error);
+    answer.textContent = result.answer;
+  } catch (error) {
+    answer.textContent = `⚠️ ${error.message || "AI teď neodpovídá."}`;
+  }
+  button.disabled = false;
+});
+
+$("month").addEventListener("change", render);
+load();
+setInterval(load, REFRESH_MINUTES * 60 * 1000);
+  </script>
 </body>
 </html>
