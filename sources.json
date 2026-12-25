@@ -1,0 +1,12 @@
+{
+  "reviews": [
+    { "name": "TechRadar",       "url": "https://www.techradar.com/feeds/tag/phones",    "category": "phone" },
+    { "name": "TechRadar",       "url": "https://www.techradar.com/feeds/tag/computing", "category": "auto" },
+    { "name": "Trusted Reviews", "url": "https://www.trustedreviews.com/feed",           "category": "auto" },
+    { "name": "PhoneArena",      "url": "https://www.phonearena.com/feed/reviews",       "category": "phone" }
+  ],
+  "news": [
+    { "name": "Živě.cz",  "url": "https://www.zive.cz/rss/sc-47/default.aspx" },
+    { "name": "Cnews.cz", "url": "https://www.cnews.cz/feed/" }
+  ]
+}

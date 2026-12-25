@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechnoVinky – technika měsíce</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Techno<span>Vinky</span></h1>
+    <label>Měsíc <select id="month"></select></label>
+  </header>
+
+  <main>
+    <p id="status">Načítám…</p>
+
+    <h2>Vítězové měsíce</h2>
+    <div class="winners">
+      <section id="phones" class="card"></section>
+      <section id="laptops" class="card"></section>
+    </div>
+
+    <h2>Zajímavá technika</h2>
+    <div id="news" class="grid"></div>
+  </main>
+
+  <footer>
+    <p>Body vycházejí ze známek redakčních recenzí (0–100). Zařízení s více recenzemi má větší váhu.</p>
+    <p id="updated"></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
