@@ -104,7 +104,7 @@ ul { list-style: none; }
   <footer>
     <p>Vítěz je zařízení, o kterém v daném měsíci píše nejvíc sledovaných webů.</p>
     <p id="updated"></p>
-    <p>Verze webu: 5</p>
+    <p>Verze webu: 6</p>
     <details>
       <summary>Stav zdrojů</summary>
       <ul id="sources"></ul>
@@ -416,19 +416,19 @@ function showKeyState() {
   $("keyforget").hidden = !saved;
 }
 
-async function callGemini(prompt, search) {
+async function callGemini(prompt) {
   const response = await fetch(AI_URL, {
     method: "POST",
     headers: { "Content-Type": "application/json", "x-goog-api-key": getKey() },
     body: JSON.stringify({
       systemInstruction: { parts: [{ text: AI_RULES }] },
-      contents: [{ role: "user", parts: [{ text: prompt }] }],
-      ...(search ? { tools: [{ google_search: {} }] } : {})
+      contents: [{ role: "user", parts: [{ text: prompt }] }]
     }),
     signal: AbortSignal.timeout(40000)
   });
   const result = await response.json();
-  if (!response.ok) throw new Error(`${response.status}: ${String(result.error?.message).slice(0, 200)}`);
+  if (response.status === 429) throw new Error("Bezplatný limit je vyčerpaný. Zkus to později.");
+  if (!response.ok) throw new Error(`Google vrátil chybu ${response.status}. Zkontroluj klíč.`);
   const text = (result.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("").trim();
   if (!text) throw new Error("prázdná odpověď");
   return text;
@@ -437,12 +437,9 @@ async function callGemini(prompt, search) {
 async function askGemini(question, product, headlines) {
   if (!getKey()) throw new Error("Nejdřív vlož svůj Gemini API klíč a dej Uložit klíč.");
   const prompt = `Produkt: ${product || "obecná otázka"}\nZprávy z webu:\n${headlines.join("\n") || "žádné"}\n\nOtázka: ${question}`;
-  try {
-    return await callGemini(prompt, true);   // nejdřív s vyhledáváním na Googlu
-  } catch (error) {
-    const answer = await callGemini(prompt, false);
-    return `${answer}\n\n⚠️ Bez vyhledávání na internetu. Důvod: ${error.message}`;
-  }
+  // Vyhledávání na internetu bezplatný klíč nedovolil, na aktuální údaje je tlačítko pod odpovědí
+  const answer = await callGemini(prompt);
+  return `${answer}\n\nAktuální ceny a novinky si ověř tlačítkem níže.`;
 }
 
 // Nabídka produktů podle vybraného měsíce
