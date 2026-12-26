@@ -68,6 +68,10 @@
         if (!response.ok) throw new Error(response.status);
         const data = await response.json();
         const key = Object.keys(data.months).sort().pop();
+        if (!key) {
+          $("month").textContent = "Zatím nemáme dost zpráv, výběr se doplní sám.";
+          return;
+        }
         const [year, month] = key.split("-");
         $("month").textContent = new Date(year, month - 1).toLocaleDateString("cs-CZ", { month: "long", year: "numeric" });
         show("phone", "📱 Telefon měsíce", data.months[key].phone);

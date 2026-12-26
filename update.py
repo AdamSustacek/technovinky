@@ -26,7 +26,8 @@ FEEDS = [
     ("TechRadar", "https://www.techradar.com/feeds/tag/computing"),
 ]
 # Slevové články se nepočítají
-SKIP = ["sleva", "slevy", "slevě", "akce", "výprodej", "kupón", "black friday", "deal", " off", "sale"]
+SKIP = ["sleva", "slevy", "slevě", "akce", "výprodej", "kupón", "black friday", "deal", " off", "sale",
+        "price cut", "discount", "giving away", "save ", "$", "£", "drops to", "lowest price", "cheapest", "trade-in"]
 
 # Konkrétní modely, které se hledají v titulcích
 PHONES = [
@@ -200,6 +201,8 @@ def main(fetch=download):
         phone, laptop = winner(chosen, PHONES), winner(chosen, LAPTOPS)
         if phone or laptop:
             months[key] = {"phone": phone, "laptop": laptop}
+        else:
+            months.pop(key, None)
 
     path.write_text(json.dumps({"updated": dt.date.today().isoformat(), "status": status,
                                 "months": months, "articles": articles},
