@@ -404,29 +404,47 @@ const AI_RULES = "Jsi poradce pro telefony a notebooky. Odpovídej česky, stru�
 
 let firebaseModels;   // připraví se jen jednou, při první otázce
 
+// Když se krok do daného času nedokončí, vyhodí srozumitelnou chybu
+function limit(promise, seconds, step) {
+  let timer;
+  const late = new Promise((_, reject) => {
+    timer = setTimeout(() => reject(new Error(`Zaseklo se to: ${step} neodpovídá (${seconds} s).`)), seconds * 1000);
+  });
+  return Promise.race([promise, late]).finally(() => clearTimeout(timer));
+}
+
 async function prepareFirebase() {
   const [app, check, ai] = await Promise.all(["app", "app-check", "ai"].map(
     (name) => import(`${FIREBASE_SDK}/firebase-${name}.js`)));
   const firebaseApp = app.initializeApp(FIREBASE_CONFIG);
-  check.initializeAppCheck(firebaseApp, {
+  const appCheck = check.initializeAppCheck(firebaseApp, {
     provider: new check.ReCaptchaEnterpriseProvider(RECAPTCHA_KEY),
     isTokenAutoRefreshEnabled: true
   });
   const service = ai.getAI(firebaseApp, { backend: new ai.GoogleAIBackend() });
   const model = (extra) => ai.getGenerativeModel(service, { model: AI_MODEL, systemInstruction: AI_RULES, ...extra });
-  return { search: model({ tools: [{ googleSearch: {} }] }), plain: model() };
+  return {
+    verify: () => check.getToken(appCheck),
+    search: model({ tools: [{ googleSearch: {} }] }),
+    plain: model()
+  };
 }
 
 async function askFirebase(question, product, headlines) {
   firebaseModels ||= prepareFirebase().catch((error) => { firebaseModels = null; throw error; });
-  const models = await firebaseModels;
+  const models = await limit(firebaseModels, 20, "načtení Firebase");
+  try {
+    await limit(models.verify(), 20, "ověření App Check (reCAPTCHA)");
+  } catch (error) {
+    throw new Error(`App Check: ${error.message}`);
+  }
   const prompt = `Produkt: ${product || "obecná otázka"}\nZprávy z webu:\n${headlines.join("\n") || "žádné"}\n\nOtázka: ${question}`;
   try {
     // Nejdřív s vyhledáváním na Googlu
-    return (await models.search.generateContent(prompt)).response.text();
+    return (await limit(models.search.generateContent(prompt), 40, "odpověď s vyhledáváním")).response.text();
   } catch (error) {
     console.warn(error);
-    const result = await models.plain.generateContent(prompt);
+    const result = await limit(models.plain.generateContent(prompt), 40, "odpověď modelu");
     return `${result.response.text()}\n\n⚠️ Bez vyhledávání na internetu.`;
   }
 }
