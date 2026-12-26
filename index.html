@@ -387,7 +387,14 @@ const BOT_URL = "https://technobot.sustacek-adam.workers.dev";
 /* --- Firebase AI Logic ---
    Až budou obě hodnoty vyplněné, AI poběží přes Firebase místo Cloudflare.
    Ani jedna z nich není tajný Gemini klíč. */
-const FIREBASE_CONFIG = null;      // objekt firebaseConfig z Firebase konzole
+const FIREBASE_CONFIG = {          // veřejné nastavení webové aplikace z Firebase konzole
+  apiKey: "AIzaSyAiyO1odkN7IR_iOH0pHwugt3OmEIASX2g",
+  authDomain: "technovinky-256bb.firebaseapp.com",
+  projectId: "technovinky-256bb",
+  storageBucket: "technovinky-256bb.firebasestorage.app",
+  messagingSenderId: "786522339049",
+  appId: "1:786522339049:web:37c6c7a6ee02f8b153e278"
+};
 const RECAPTCHA_KEY = "";          // "site key" reCAPTCHA Enterprise pro App Check
 const FIREBASE_SDK = "https://www.gstatic.com/firebasejs/13.5.1";
 const AI_MODEL = "gemini-4-hydrogen";
