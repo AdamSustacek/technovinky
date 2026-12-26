@@ -60,6 +60,7 @@ ul { list-style: none; }
 .bot button { background: var(--accent); border: 0; font-weight: 700; cursor: pointer; }
 #chat p { margin-bottom: 12px; white-space: pre-wrap; overflow-wrap: anywhere; }
 #chat .me { color: var(--accent); }
+#chat .google { display: inline-block; margin-top: 8px; border: 1px solid var(--line); border-radius: 999px; padding: 6px 14px; }
   </style>
 </head>
 <body>
@@ -96,7 +97,7 @@ ul { list-style: none; }
   <footer>
     <p>Vítěz je zařízení, o kterém v daném měsíci píše nejvíc sledovaných webů.</p>
     <p id="updated"></p>
-    <p>Verze webu: 3</p>
+    <p>Verze webu: 4</p>
     <details>
       <summary>Stav zdrojů</summary>
       <ul id="sources"></ul>
@@ -490,6 +491,10 @@ $("ask").addEventListener("submit", async (event) => {
       .map((n) => `${n.title} – ${n.summary}`);
     const ask = FIREBASE_CONFIG && RECAPTCHA_KEY ? askFirebase : askWorker;
     answer.textContent = await ask(question, product, headlines);
+    // Odkaz na aktuální informace z internetu (nepotřebuje žádný klíč)
+    const query = encodeURIComponent(`${product} ${question}`.trim());
+    const google = link("🔎 Ověřit na Googlu", `https://www.google.com/search?q=${query}`, "google");
+    answer.append(el("br"), google);
   } catch (error) {
     answer.textContent = `⚠️ ${error.message || "AI teď neodpovídá."}`;
   }
