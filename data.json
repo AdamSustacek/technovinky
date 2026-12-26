@@ -1,0 +1,875 @@
+{
+ "updated": "2026-12-26",
+ "status": [
+  "Živě.cz: CHYBA zakázáno v robots.txt",
+  "Cnews.cz: 10",
+  "The Verge: 10",
+  "Engadget: 20",
+  "TechRadar: 50",
+  "TechRadar: 50"
+ ],
+ "months": {
+  "2026-12": {
+   "phone": {
+    "name": "iPhone 18 Pro",
+    "sources": 1,
+    "count": 1,
+    "links": [
+     {
+      "source": "TechRadar",
+      "title": "AT&T is giving away the iPhone 18 Pro with a new unlimited plan — and there's no trade-in required this time",
+      "link": "https://www.techradar.com/phones/iphone/at-and-t-is-giving-away-the-iphone-18-pro-with-a-new-unlimited-plan-and-theres-no-trade-in-required-this-time"
+     }
+    ]
+   },
+   "laptop": {
+    "name": "OmniBook 7",
+    "sources": 1,
+    "count": 1,
+    "links": [
+     {
+      "source": "TechRadar",
+      "title": "HP's OmniBook 7 laptop with 32GB of DDR5 RAM and a 2TB SSD gets a whopping $1,200 price cut",
+      "link": "https://www.techradar.com/pro/hps-omnibook-7-laptop-with-an-intel-core-9-270h-cpu-32gb-of-ddr5-memory-and-2tb-ssd-gets-a-massive-usd1-200-price-cut"
+     }
+    ]
+   }
+  }
+ },
+ "articles": {
+  "https://www.cnews.cz/clanky/dvaadvacitka-po-praze-salina-po-brne-cesi-s-pomoci-ai-vytvorili-dva-skvele-tramvajove-simulatory/?utm_source=rss&utm_medium=text&utm_campaign=rss": {
+   "source": "Cnews.cz",
+   "title": "Dvaadvacítka po Praze, šalina po Brně. Češi s pomocí AI vytvořili dva skvělé tramvajové simulátory",
+   "link": "https://www.cnews.cz/clanky/dvaadvacitka-po-praze-salina-po-brne-cesi-s-pomoci-ai-vytvorili-dva-skvele-tramvajove-simulatory/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+   "date": "2026-12-26"
+  },
+  "https://www.cnews.cz/clanky/v-experimentu-nechali-ai-verit-ze-lide-vymreli-ta-zacala-autonomne-patrat-po-prezivsich-mimo-jine/?utm_source=rss&utm_medium=text&utm_campaign=rss": {
+   "source": "Cnews.cz",
+   "title": "V experimentu nechali AI věřit, že lidé vymřeli. Ta začala autonomně pátrat po přeživších, mimo jiné",
+   "link": "https://www.cnews.cz/clanky/v-experimentu-nechali-ai-verit-ze-lide-vymreli-ta-zacala-autonomne-patrat-po-prezivsich-mimo-jine/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+   "date": "2026-12-26"
+  },
+  "https://www.cnews.cz/clanky/hra-zadarmo-k-vanocum-epic-games-store-rozdava-aaa-strilecku-lze-ji-ziskat-jen-24-hodin/?utm_source=rss&utm_medium=text&utm_campaign=rss": {
+   "source": "Cnews.cz",
+   "title": "Hra zadarmo k Vánocům: Epic Games Store rozdává AAA střílečku, lze ji získat jen 24 hodin",
+   "link": "https://www.cnews.cz/clanky/hra-zadarmo-k-vanocum-epic-games-store-rozdava-aaa-strilecku-lze-ji-ziskat-jen-24-hodin/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+   "date": "2026-12-25"
+  },
+  "https://www.cnews.cz/clanky/rusko-zavadi-limity-na-internet-navrh-zakona-pocita-se-stopem-50-gb-mesicne/?utm_source=rss&utm_medium=text&utm_campaign=rss": {
+   "source": "Cnews.cz",
+   "title": "Rusko zavádí limity na internet. Návrh zákona počítá se stopem 50 GB měsíčně",
+   "link": "https://www.cnews.cz/clanky/rusko-zavadi-limity-na-internet-navrh-zakona-pocita-se-stopem-50-gb-mesicne/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+   "date": "2026-12-25"
+  },
+  "https://www.cnews.cz/clanky/kdo-bydlel-u-vas-doma-pred-sto-lety-tyhle-ceske-weby-odhaluji-neuveritelne-stripky-z-minulosti/?utm_source=rss&utm_medium=text&utm_campaign=rss": {
+   "source": "Cnews.cz",
+   "title": "Kdo bydlel u vás doma před sto lety? Tyhle české weby odhalují neuvěřitelné střípky z minulosti",
+   "link": "https://www.cnews.cz/clanky/kdo-bydlel-u-vas-doma-pred-sto-lety-tyhle-ceske-weby-odhaluji-neuveritelne-stripky-z-minulosti/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+   "date": "2026-12-25"
+  },
+  "https://www.cnews.cz/clanky/hra-zadarmo-pod-stromecek-epic-games-store-rozdava-nekolikrat-ocenene-rpg-lze-ho-ziskat-jen-24-hodin/?utm_source=rss&utm_medium=text&utm_campaign=rss": {
+   "source": "Cnews.cz",
+   "title": "Hra zadarmo pod stromeček: Epic Games Store rozdává několikrát oceněné RPG, lze ho získat jen 24 hodin",
+   "link": "https://www.cnews.cz/clanky/hra-zadarmo-pod-stromecek-epic-games-store-rozdava-nekolikrat-ocenene-rpg-lze-ho-ziskat-jen-24-hodin/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+   "date": "2026-12-24"
+  },
+  "https://www.cnews.cz/clanky/jak-si-zkratit-cekani-na-jeziska-zahrajte-si-ikonicke-herni-klasiky-primo-v-prohlizeci-a-zdarma/?utm_source=rss&utm_medium=text&utm_campaign=rss": {
+   "source": "Cnews.cz",
+   "title": "Jak si zkrátit čekání na Ježíška? Zahrajte si ikonické herní klasiky přímo v prohlížeči a zdarma",
+   "link": "https://www.cnews.cz/clanky/jak-si-zkratit-cekani-na-jeziska-zahrajte-si-ikonicke-herni-klasiky-primo-v-prohlizeci-a-zdarma/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+   "date": "2026-12-24"
+  },
+  "https://www.cnews.cz/clanky/epic-games-store-rozdava-po-24-hodin-zadarmo-hru-fortune-seller-tvrdy-zivot-v-ezoterickem-kseftu/?utm_source=rss&utm_medium=text&utm_campaign=rss": {
+   "source": "Cnews.cz",
+   "title": "Epic Games Store rozdává po 24 hodin zadarmo hru Fortune Seller: Tvrdý život v ezoterickém kšeftu",
+   "link": "https://www.cnews.cz/clanky/epic-games-store-rozdava-po-24-hodin-zadarmo-hru-fortune-seller-tvrdy-zivot-v-ezoterickem-kseftu/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+   "date": "2026-12-23"
+  },
+  "https://www.cnews.cz/clanky/cech-z-hradce-kralove-rozjel-vlastni-pronajem-ai-pocitacu-vyzkouseli-jsme-co-vse-nabizi/?utm_source=rss&utm_medium=text&utm_campaign=rss": {
+   "source": "Cnews.cz",
+   "title": "Čech z Hradce Králové rozjel vlastní pronájem AI počítačů. Vyzkoušeli jsme, co vše nabízí",
+   "link": "https://www.cnews.cz/clanky/cech-z-hradce-kralove-rozjel-vlastni-pronajem-ai-pocitacu-vyzkouseli-jsme-co-vse-nabizi/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+   "date": "2026-12-23"
+  },
+  "https://www.cnews.cz/clanky/epic-games-store-rozdava-k-vanocum-zadarmo-dalsi-hru-dungeon-clawler-je-k-mani-po-24-hodin/?utm_source=rss&utm_medium=text&utm_campaign=rss": {
+   "source": "Cnews.cz",
+   "title": "Epic Games Store rozdává k Vánocům zadarmo další hru: Dungeon Clawler je k mání po 24 hodin",
+   "link": "https://www.cnews.cz/clanky/epic-games-store-rozdava-k-vanocum-zadarmo-dalsi-hru-dungeon-clawler-je-k-mani-po-24-hodin/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+   "date": "2026-12-22"
+  },
+  "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni": {
+   "source": "The Verge",
+   "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+   "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+   "date": "2026-12-25"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": {
+   "source": "The Verge",
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "date": "2026-12-25"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": {
+   "source": "The Verge",
+   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+   "date": "2026-12-24"
+  },
+  "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands": {
+   "source": "The Verge",
+   "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+   "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+   "date": "2026-12-24"
+  },
+  "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban": {
+   "source": "The Verge",
+   "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+   "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+   "date": "2026-12-24"
+  },
+  "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration": {
+   "source": "The Verge",
+   "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+   "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+   "date": "2026-12-23"
+  },
+  "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review": {
+   "source": "The Verge",
+   "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+   "link": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review",
+   "date": "2026-12-23"
+  },
+  "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap": {
+   "source": "The Verge",
+   "title": "The year wearables got creepy",
+   "link": "https://www.theverge.com/tech/1060464/2026-wearables-surveillance-meta-smart-glasses-apple-watch-siri-recap",
+   "date": "2026-12-23"
+  },
+  "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses": {
+   "source": "The Verge",
+   "title": "Meta is glasslighting me on smart glasses privacy",
+   "link": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+   "date": "2026-12-23"
+  },
+  "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os": {
+   "source": "The Verge",
+   "title": "This $99 phone has a vibe-codable OS",
+   "link": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+   "date": "2026-12-23"
+  },
+  "https://www.engadget.com/2352582/wear-os-watches-save-battery-using-phone-gps/": {
+   "source": "Engadget",
+   "title": "Your Wear OS smartwatch can use your phone to save battery when finding your location",
+   "link": "https://www.engadget.com/2352582/wear-os-watches-save-battery-using-phone-gps/",
+   "date": "2026-12-26"
+  },
+  "https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited/": {
+   "source": "Engadget",
+   "title": "Using ChatGPT in CarPlay is great, but there are some limitations",
+   "link": "https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited/",
+   "date": "2026-12-26"
+  },
+  "https://www.engadget.com/2356738/refurbished-ram-cost-cutting-trick-for-2027-phones/": {
+   "source": "Engadget",
+   "title": "Your 2027 phone may have refurbished parts thanks to a cost-cutting trick",
+   "link": "https://www.engadget.com/2356738/refurbished-ram-cost-cutting-trick-for-2027-phones/",
+   "date": "2026-12-26"
+  },
+  "https://www.engadget.com/2352558/smart-heaters-warm-home-pros-and-cons/": {
+   "source": "Engadget",
+   "title": "The pros and cons of using smart heaters to warm up your home",
+   "link": "https://www.engadget.com/2352558/smart-heaters-warm-home-pros-and-cons/",
+   "date": "2026-12-26"
+  },
+  "https://www.engadget.com/2352433/firefox-tweaks-more-secure-than-google-chrome/": {
+   "source": "Engadget",
+   "title": "Firefox is more secure and private than Chrome with these 8 tweaks",
+   "link": "https://www.engadget.com/2352433/firefox-tweaks-more-secure-than-google-chrome/",
+   "date": "2026-12-26"
+  },
+  "https://www.engadget.com/2352550/most-helpful-updates-windows-11-december-patch/": {
+   "source": "Engadget",
+   "title": "The most helpful updates in Windows 11's December patch",
+   "link": "https://www.engadget.com/2352550/most-helpful-updates-windows-11-december-patch/",
+   "date": "2026-12-26"
+  },
+  "https://www.engadget.com/2352546/usb-ports-stop-working-pc-wakes-from-sleep/": {
+   "source": "Engadget",
+   "title": "Why your USB ports stop working after your PC wakes from sleep",
+   "link": "https://www.engadget.com/2352546/usb-ports-stop-working-pc-wakes-from-sleep/",
+   "date": "2026-12-26"
+  },
+  "https://www.engadget.com/2352529/what-phone-service-bars-actually-mean/": {
+   "source": "Engadget",
+   "title": "What do your phone's service bars actually mean?",
+   "link": "https://www.engadget.com/2352529/what-phone-service-bars-actually-mean/",
+   "date": "2026-12-26"
+  },
+  "https://www.engadget.com/2352519/home-appliances-can-power-with-3000-wh-solar-generator/": {
+   "source": "Engadget",
+   "title": "7 types of home appliances you can power with a 3000 watt-hour solar generator",
+   "link": "https://www.engadget.com/2352519/home-appliances-can-power-with-3000-wh-solar-generator/",
+   "date": "2026-12-26"
+  },
+  "https://www.engadget.com/2352512/avoid-fully-discharging-phone-laptop-battery/": {
+   "source": "Engadget",
+   "title": "Think twice before letting your phone or laptop batteries fully discharge",
+   "link": "https://www.engadget.com/2352512/avoid-fully-discharging-phone-laptop-battery/",
+   "date": "2026-12-26"
+  },
+  "https://www.engadget.com/2352505/android-phones-upcoming-changes-2027/": {
+   "source": "Engadget",
+   "title": "6 changes coming to Android phones in 2027",
+   "link": "https://www.engadget.com/2352505/android-phones-upcoming-changes-2027/",
+   "date": "2026-12-26"
+  },
+  "https://www.engadget.com/2352323/why-are-spam-calls-getting-worse/": {
+   "source": "Engadget",
+   "title": "New laws were supposed to stop spam calls, so why are you getting more of them?",
+   "link": "https://www.engadget.com/2352323/why-are-spam-calls-getting-worse/",
+   "date": "2026-12-26"
+  },
+  "https://www.engadget.com/2352069/smart-glasses-with-best-battery-life/": {
+   "source": "Engadget",
+   "title": "Which smart glasses have the best battery life?",
+   "link": "https://www.engadget.com/2352069/smart-glasses-with-best-battery-life/",
+   "date": "2026-12-26"
+  },
+  "https://www.engadget.com/2352426/ring-camera-surprising-uses/": {
+   "source": "Engadget",
+   "title": "6 surprising things you can do with your Ring camera",
+   "link": "https://www.engadget.com/2352426/ring-camera-surprising-uses/",
+   "date": "2026-12-26"
+  },
+  "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/": {
+   "source": "Engadget",
+   "title": "Your next set of power tools may include Bluetooth — here's why",
+   "link": "https://www.engadget.com/2356418/why-set-power-tools-may-include-bluetooth/",
+   "date": "2026-12-25"
+  },
+  "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/": {
+   "source": "Engadget",
+   "title": "Here's how much AppleCare cost in 2020 vs. 2026",
+   "link": "https://www.engadget.com/2356416/how-much-applecare-cost-2020-vs-2026/",
+   "date": "2026-12-25"
+  },
+  "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/": {
+   "source": "Engadget",
+   "title": "Common reasons your iPhone battery can drain while charging",
+   "link": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
+   "date": "2026-12-25"
+  },
+  "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/": {
+   "source": "Engadget",
+   "title": "5 ways Apple's accessibility features have updated with iOS 27",
+   "link": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+   "date": "2026-12-25"
+  },
+  "https://www.engadget.com/2356544/x-free-users-long-form-articles/": {
+   "source": "Engadget",
+   "title": "X's free users can now post long-form articles",
+   "link": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
+   "date": "2026-12-25"
+  },
+  "https://www.engadget.com/2356089/tesla-new-models-debut-2027/": {
+   "source": "Engadget",
+   "title": "4 new Tesla models making their debut in 2027",
+   "link": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+   "date": "2026-12-24"
+  },
+  "https://www.techradar.com/phones/iphone/just-got-a-new-iphone-here-are-7-settings-to-change-right-away": {
+   "source": "TechRadar",
+   "title": "Just got a new iPhone? Here are 7 settings to change right away",
+   "link": "https://www.techradar.com/phones/iphone/just-got-a-new-iphone-here-are-7-settings-to-change-right-away",
+   "date": "2026-12-25"
+  },
+  "https://www.techradar.com/phones/sony-xperia-phones/sony-xperia-1-viii-review": {
+   "source": "TechRadar",
+   "title": "Sony Xperia 1 VIII review: a Sony device through and through — premium, high-performing, and pricey",
+   "link": "https://www.techradar.com/phones/sony-xperia-phones/sony-xperia-1-viii-review",
+   "date": "2026-12-24"
+  },
+  "https://www.techradar.com/phones/7-highest-scoring-phones-tablets-and-accessories-of-2026-from-the-iphone-18-pro-to-the-iniu-snapgo-air": {
+   "source": "TechRadar",
+   "title": "The 7 best-reviewed phones, tablets, and accessories of 2026",
+   "link": "https://www.techradar.com/phones/7-highest-scoring-phones-tablets-and-accessories-of-2026-from-the-iphone-18-pro-to-the-iniu-snapgo-air",
+   "date": "2026-12-24"
+  },
+  "https://www.techradar.com/phones/samsungs-boxing-day-sale-is-already-live-get-gbp200-off-the-galaxy-s26-ultra-galaxy-z-fold-8-s90h-oled-r85h-micro-rgb-and-more": {
+   "source": "TechRadar",
+   "title": "Samsung's Boxing Day sale is already live — get £200 off the Galaxy S26 Ultra, Galaxy Z Fold 8, S90H OLED, R85H Micro RGB, and more",
+   "link": "https://www.techradar.com/phones/samsungs-boxing-day-sale-is-already-live-get-gbp200-off-the-galaxy-s26-ultra-galaxy-z-fold-8-s90h-oled-r85h-micro-rgb-and-more",
+   "date": "2026-12-24"
+  },
+  "https://www.techradar.com/audio/google-pixels-new-now-playing-update-essentially-allows-your-phone-to-openly-admit-how-frequently-it-spies-on-you": {
+   "source": "TechRadar",
+   "title": "Google Pixel's new music recognition mode steps into creepy territory",
+   "link": "https://www.techradar.com/audio/google-pixels-new-now-playing-update-essentially-allows-your-phone-to-openly-admit-how-frequently-it-spies-on-you",
+   "date": "2026-12-24"
+  },
+  "https://www.techradar.com/phones/mint-mobiles-huge-holiday-sale-wont-last-much-longer-get-usd500-off-a-galaxy-s26-pixel-11-and-a-one-year-unlimited-plan-for-usd15-mo": {
+   "source": "TechRadar",
+   "title": "Mint Mobile's huge holiday sale won't last much longer — get $500 off a Galaxy S26, Pixel 11, and a one-year unlimited plan for $15/mo",
+   "link": "https://www.techradar.com/phones/mint-mobiles-huge-holiday-sale-wont-last-much-longer-get-usd500-off-a-galaxy-s26-pixel-11-and-a-one-year-unlimited-plan-for-usd15-mo",
+   "date": "2026-12-23"
+  },
+  "https://www.techradar.com/phones/all-i-want-for-christmas-is-ai-guardrails-even-if-i-know-its-probably-too-late": {
+   "source": "TechRadar",
+   "title": "All I want for Christmas is AI guardrails — even if I know it's probably too late",
+   "link": "https://www.techradar.com/phones/all-i-want-for-christmas-is-ai-guardrails-even-if-i-know-its-probably-too-late",
+   "date": "2026-12-23"
+  },
+  "https://www.techradar.com/phones/theres-a-new-usd99-smartphone-thats-so-deep-on-ai-you-have-to-vibe-code-all-your-own-apps-its-a-motorola-g-play-that-swaps-android-for-a-military-grade-kernel": {
+   "source": "TechRadar",
+   "title": "There's a new $99 smartphone that makes you vibe code all your own apps",
+   "link": "https://www.techradar.com/phones/theres-a-new-usd99-smartphone-thats-so-deep-on-ai-you-have-to-vibe-code-all-your-own-apps-its-a-motorola-g-play-that-swaps-android-for-a-military-grade-kernel",
+   "date": "2026-12-22"
+  },
+  "https://www.techradar.com/pro/vodafone-says-business-mobile-has-reached-a-turning-point-but-better-connectivity-could-save-firms-billions-every-year": {
+   "source": "TechRadar",
+   "title": "Vodafone says 'business mobile has reached a turning point' — but better connectivity could save firms billions every year",
+   "link": "https://www.techradar.com/pro/vodafone-says-business-mobile-has-reached-a-turning-point-but-better-connectivity-could-save-firms-billions-every-year",
+   "date": "2026-12-22"
+  },
+  "https://www.techradar.com/phones/i-spent-a-weekend-with-the-commodore-callback-8020-retro-flip-phone-and-im-not-ready-for-this-time-machine": {
+   "source": "TechRadar",
+   "title": "I spent a weekend with Commodore’s retro flip phone — and nostalgia only gets you so far",
+   "link": "https://www.techradar.com/phones/i-spent-a-weekend-with-the-commodore-callback-8020-retro-flip-phone-and-im-not-ready-for-this-time-machine",
+   "date": "2026-12-21"
+  },
+  "https://www.techradar.com/pro/security/they-put-apple-on-the-cve-and-give-me-no-credits-researcher-says-apple-took-credit-for-two-iphone-flaws-he-reported": {
+   "source": "TechRadar",
+   "title": "'They put Apple on the CVE and give me no credits': Researcher says Apple took credit for two iPhone flaws he reported",
+   "link": "https://www.techradar.com/pro/security/they-put-apple-on-the-cve-and-give-me-no-credits-researcher-says-apple-took-credit-for-two-iphone-flaws-he-reported",
+   "date": "2026-12-21"
+  },
+  "https://www.techradar.com/phones/iphone/goodbye-iphone-6s-plus-classic-apple-smartphone-officially-branded-obsolete-but-the-iphone-6s-lives-on-after-11-year-run": {
+   "source": "TechRadar",
+   "title": "Apple says the iPhone 6S Plus and iPhone XS Max are now 'obsolete'",
+   "link": "https://www.techradar.com/phones/iphone/goodbye-iphone-6s-plus-classic-apple-smartphone-officially-branded-obsolete-but-the-iphone-6s-lives-on-after-11-year-run",
+   "date": "2026-12-20"
+  },
+  "https://www.techradar.com/phones/iphone/psa-its-your-last-chance-to-submit-a-claim-in-apples-usd250-million-iphone-ai-lawsuit": {
+   "source": "TechRadar",
+   "title": "The deadline for Apple's $250 million AI lawsuit is December 21 — so claim now",
+   "link": "https://www.techradar.com/phones/iphone/psa-its-your-last-chance-to-submit-a-claim-in-apples-usd250-million-iphone-ai-lawsuit",
+   "date": "2026-12-17"
+  },
+  "https://www.techradar.com/phones/google-pixel-phones/google-looks-set-to-add-a-vital-warning-to-the-pixel-11-series-magic-capture-feature": {
+   "source": "TechRadar",
+   "title": "Google Pixel 11's Magic Capture feature to soon include a 24-hour storage warning",
+   "link": "https://www.techradar.com/phones/google-pixel-phones/google-looks-set-to-add-a-vital-warning-to-the-pixel-11-series-magic-capture-feature",
+   "date": "2026-12-17"
+  },
+  "https://www.techradar.com/phones/iphone/at-and-t-is-giving-away-the-iphone-18-pro-with-a-new-unlimited-plan-and-theres-no-trade-in-required-this-time": {
+   "source": "TechRadar",
+   "title": "AT&T is giving away the iPhone 18 Pro with a new unlimited plan — and there's no trade-in required this time",
+   "link": "https://www.techradar.com/phones/iphone/at-and-t-is-giving-away-the-iphone-18-pro-with-a-new-unlimited-plan-and-theres-no-trade-in-required-this-time",
+   "date": "2026-12-16"
+  },
+  "https://www.techradar.com/phones/ios/ios-27-4-beta-teases-image-search-in-safari-a-search-or-ask-field-in-the-app-store-and-apple-music-and-more-new-features": {
+   "source": "TechRadar",
+   "title": "iOS 27.4 beta adds Image Search to Safari and AI tools to the App Store",
+   "link": "https://www.techradar.com/phones/ios/ios-27-4-beta-teases-image-search-in-safari-a-search-or-ask-field-in-the-app-store-and-apple-music-and-more-new-features",
+   "date": "2026-12-16"
+  },
+  "https://www.techradar.com/pro/phone-communications/bt-bid-for-talktalk-edges-closer-after-uk-government-gives-its-initial-approval-to-lifeline-deal": {
+   "source": "TechRadar",
+   "title": "BT bid for TalkTalk officially finalised after UK Government gives its approval to 'lifeline' deal",
+   "link": "https://www.techradar.com/pro/phone-communications/bt-bid-for-talktalk-edges-closer-after-uk-government-gives-its-initial-approval-to-lifeline-deal",
+   "date": "2026-12-16"
+  },
+  "https://www.techradar.com/pro/phone-communications/this-usd430-rugged-smartphone-can-measure-distances-over-a-kilometer-away-and-packs-a-huge-11-000mah-battery": {
+   "source": "TechRadar",
+   "title": "This $430 rugged smartphone can measure distances over a kilometer away — and packs a huge 11,000mAh battery",
+   "link": "https://www.techradar.com/pro/phone-communications/this-usd430-rugged-smartphone-can-measure-distances-over-a-kilometer-away-and-packs-a-huge-11-000mah-battery",
+   "date": "2026-12-15"
+  },
+  "https://www.techradar.com/phones/over-50-million-phones-launched-in-2027-could-come-with-refurbished-memory-inside-and-buyers-are-in-the-dark-about-the-cost-cutting-trick": {
+   "source": "TechRadar",
+   "title": "More than 50 million phones could come with refurbished memory in 2027",
+   "link": "https://www.techradar.com/phones/over-50-million-phones-launched-in-2027-could-come-with-refurbished-memory-inside-and-buyers-are-in-the-dark-about-the-cost-cutting-trick",
+   "date": "2026-12-15"
+  },
+  "https://www.techradar.com/phones/mobile-network-plan-benefit-switch-xfinity": {
+   "source": "TechRadar",
+   "title": "What is Xfinity Mobile? Plans, network benefits, and how to switch",
+   "link": "https://www.techradar.com/phones/mobile-network-plan-benefit-switch-xfinity",
+   "date": "2026-12-15"
+  },
+  "https://www.techradar.com/phones/ios/psa-ios-27-3-has-reportedly-broken-icloud-private-relay": {
+   "source": "TechRadar",
+   "title": "iCloud Private Relay bug returns with the release of iOS 27.3",
+   "link": "https://www.techradar.com/phones/ios/psa-ios-27-3-has-reportedly-broken-icloud-private-relay",
+   "date": "2026-12-15"
+  },
+  "https://www.techradar.com/phones/google-pixel-phones/cant-find-a-ps5-in-australia-vodafone-is-giving-away-free-playstation-consoles-with-a-flagship-phone-but-only-until-tomorrow": {
+   "source": "TechRadar",
+   "title": "Can’t find a PS5 in Australia? Vodafone is giving away free PlayStation consoles with a flagship phone — but only until later today",
+   "link": "https://www.techradar.com/phones/google-pixel-phones/cant-find-a-ps5-in-australia-vodafone-is-giving-away-free-playstation-consoles-with-a-flagship-phone-but-only-until-tomorrow",
+   "date": "2026-12-15"
+  },
+  "https://www.techradar.com/phones/ios/ios-28-tipped-to-bring-ipad-style-multitasking-to-your-iphone-here-are-5-other-android-features-i-want-apple-to-steal": {
+   "source": "TechRadar",
+   "title": "iOS 28 could include improved multitasking — here are 5 other Android features I want Apple to steal",
+   "link": "https://www.techradar.com/phones/ios/ios-28-tipped-to-bring-ipad-style-multitasking-to-your-iphone-here-are-5-other-android-features-i-want-apple-to-steal",
+   "date": "2026-12-14"
+  },
+  "https://www.techradar.com/phones/honor-phones/honor-magic-9-pro-max-review": {
+   "source": "TechRadar",
+   "title": "Honor Magic 9 Pro Max review: lights, camera, battery!",
+   "link": "https://www.techradar.com/phones/honor-phones/honor-magic-9-pro-max-review",
+   "date": "2026-12-14"
+  },
+  "https://www.techradar.com/phones/motorola-phones/motorola-edge-70-plus-review": {
+   "source": "TechRadar",
+   "title": "Motorola Edge 70 Plus review: a solid mid-ranger with a curved display",
+   "link": "https://www.techradar.com/phones/motorola-phones/motorola-edge-70-plus-review",
+   "date": "2026-12-13"
+  },
+  "https://www.techradar.com/phones/krillion-has-taken-the-internet-by-storm-i-spoke-to-gamers-and-publishers-about-what-the-browser-based-trivia-phenomenon-could-mean-for-the-future-of-mobile-gaming-i-play-it-every-day-when-i-wake-up": {
+   "source": "TechRadar",
+   "title": "Krillion has taken the internet by storm — I spoke to gamers and publishers to find out why",
+   "link": "https://www.techradar.com/phones/krillion-has-taken-the-internet-by-storm-i-spoke-to-gamers-and-publishers-about-what-the-browser-based-trivia-phenomenon-could-mean-for-the-future-of-mobile-gaming-i-play-it-every-day-when-i-wake-up",
+   "date": "2026-12-12"
+  },
+  "https://www.techradar.com/phones/android/the-long-awaited-android-auto-redesign-is-now-rolling-out-to-users-and-heres-how-it-looks": {
+   "source": "TechRadar",
+   "title": "The long-awaited Android Auto redesign is now rolling out to users",
+   "link": "https://www.techradar.com/phones/android/the-long-awaited-android-auto-redesign-is-now-rolling-out-to-users-and-heres-how-it-looks",
+   "date": "2026-12-12"
+  },
+  "https://www.techradar.com/phones/ios/gta-6-player-adds-ios-27-to-in-game-phone-watch-them-play-subway-surfers-temple-run-and-more-in-vice-city": {
+   "source": "TechRadar",
+   "title": "GTA 6 modder adds iOS 27 to in-game phone — and you can even play Temple Run on it",
+   "link": "https://www.techradar.com/phones/ios/gta-6-player-adds-ios-27-to-in-game-phone-watch-them-play-subway-surfers-temple-run-and-more-in-vice-city",
+   "date": "2026-12-11"
+  },
+  "https://www.techradar.com/phones/network-providers/spacex-accuses-at-and-t-of-laughable-conspiracy-theory-about-its-starlink-plans-urges-fcc-to-ignore-unserious-arguments-ahead-of-800-mhz-spectrum-ruling": {
+   "source": "TechRadar",
+   "title": "SpaceX dismisses AT&T's arguments about Starlink spectrum plans as 'unserious'",
+   "link": "https://www.techradar.com/phones/network-providers/spacex-accuses-at-and-t-of-laughable-conspiracy-theory-about-its-starlink-plans-urges-fcc-to-ignore-unserious-arguments-ahead-of-800-mhz-spectrum-ruling",
+   "date": "2026-12-10"
+  },
+  "https://www.techradar.com/phones/huawei-phones/i-spent-a-week-with-the-huawei-pura-x-max-and-its-raised-my-expectations-for-the-iphone-duo-2-and-galaxy-z-fold-9": {
+   "source": "TechRadar",
+   "title": "I spent a week with the Huawei Pura X Max, and it’s raised my expectations for the iPhone Duo 2",
+   "link": "https://www.techradar.com/phones/huawei-phones/i-spent-a-week-with-the-huawei-pura-x-max-and-its-raised-my-expectations-for-the-iphone-duo-2-and-galaxy-z-fold-9",
+   "date": "2026-12-10"
+  },
+  "https://www.techradar.com/phones/samsung-galaxy-phones/samsung-launches-a-mega-christmas-cashback-offer-up-to-gbp200-off-the-galaxy-z-fold-8-galaxy-buds-4-pro-for-gbp79-and-more": {
+   "source": "TechRadar",
+   "title": "Samsung launches a mega Christmas cashback offer — up to £200 off the Galaxy Z Fold 8, Galaxy Buds 4 Pro for £79, and more",
+   "link": "https://www.techradar.com/phones/samsung-galaxy-phones/samsung-launches-a-mega-christmas-cashback-offer-up-to-gbp200-off-the-galaxy-z-fold-8-galaxy-buds-4-pro-for-gbp79-and-more",
+   "date": "2026-12-09"
+  },
+  "https://www.techradar.com/phones/samsung-galaxy-phones/samsung-launches-the-combat-ready-galaxy-s26-defence-edition-complete-with-night-vision-goggle-mode-rain-mode-and-more": {
+   "source": "TechRadar",
+   "title": "New Samsung Galaxy S26 Defence Edition includes night vision and rain modes",
+   "link": "https://www.techradar.com/phones/samsung-galaxy-phones/samsung-launches-the-combat-ready-galaxy-s26-defence-edition-complete-with-night-vision-goggle-mode-rain-mode-and-more",
+   "date": "2026-12-09"
+  },
+  "https://www.techradar.com/computing/social-media/right-diagnosis-wrong-prescription-the-5-biggest-problems-with-the-uk-social-media-ban-for-under-16s-according-to-critics": {
+   "source": "TechRadar",
+   "title": "The 5 biggest problems with the UK social media ban, according to critics",
+   "link": "https://www.techradar.com/computing/social-media/right-diagnosis-wrong-prescription-the-5-biggest-problems-with-the-uk-social-media-ban-for-under-16s-according-to-critics",
+   "date": "2026-12-08"
+  },
+  "https://www.techradar.com/phones/network-providers/therell-be-no-cost-advantage-verizon-ceo-says-elon-musk-wont-turn-starlink-mobile-into-a-serious-threat-anytime-soon": {
+   "source": "TechRadar",
+   "title": "Verizon CEO says Starlink Mobile won't be a serious threat anytime soon",
+   "link": "https://www.techradar.com/phones/network-providers/therell-be-no-cost-advantage-verizon-ceo-says-elon-musk-wont-turn-starlink-mobile-into-a-serious-threat-anytime-soon",
+   "date": "2026-12-08"
+  },
+  "https://www.techradar.com/phones/google-pixel-phones/playstation-5-stock-may-have-run-dry-in-australia-but-theres-one-way-you-can-score-one-thanks-to-this-vodafone-offer": {
+   "source": "TechRadar",
+   "title": "PlayStation 5 stock may have run dry in Australia, but there’s one way you can score one thanks to this Vodafone offer",
+   "link": "https://www.techradar.com/phones/google-pixel-phones/playstation-5-stock-may-have-run-dry-in-australia-but-theres-one-way-you-can-score-one-thanks-to-this-vodafone-offer",
+   "date": "2026-12-08"
+  },
+  "https://www.techradar.com/phones/huawei-phones/i-tried-the-tri-folding-huawei-mate-xt-2-and-its-an-outrageously-impressive-and-excessive-piece-of-engineering": {
+   "source": "TechRadar",
+   "title": "I tried the tri-folding Huawei Mate XT 2, and it’s an outrageously impressive (and excessive) piece of engineering",
+   "link": "https://www.techradar.com/phones/huawei-phones/i-tried-the-tri-folding-huawei-mate-xt-2-and-its-an-outrageously-impressive-and-excessive-piece-of-engineering",
+   "date": "2026-12-07"
+  },
+  "https://www.techradar.com/home/small-appliances/aqua-splash-is-pantones-color-of-the-year-ive-picked-12-vibrant-gifts-and-gadgets-inspired-by-this-on-trend-hue": {
+   "source": "TechRadar",
+   "title": "Aqua Splash is the color of 2027 — I’ve picked 12 vibrant gifts and gadgets inspired by this on-trend hue",
+   "link": "https://www.techradar.com/home/small-appliances/aqua-splash-is-pantones-color-of-the-year-ive-picked-12-vibrant-gifts-and-gadgets-inspired-by-this-on-trend-hue",
+   "date": "2026-12-07"
+  },
+  "https://www.techradar.com/audio/portable-media-players/this-app-turns-an-old-phone-into-an-audiophile-music-machine-by-replacing-androids-lossy-music-tech": {
+   "source": "TechRadar",
+   "title": "I tried an app that turn old Android phones into hi-res audio players, and it has a secret weapon",
+   "link": "https://www.techradar.com/audio/portable-media-players/this-app-turns-an-old-phone-into-an-audiophile-music-machine-by-replacing-androids-lossy-music-tech",
+   "date": "2026-12-07"
+  },
+  "https://www.techradar.com/phones/iphone/this-new-airtag-2-rival-has-a-customizable-e-ink-screen-and-works-with-find-my": {
+   "source": "TechRadar",
+   "title": "The Ugreen FineTrack Pro is a new AirTag alternative with an E Ink screen",
+   "link": "https://www.techradar.com/phones/iphone/this-new-airtag-2-rival-has-a-customizable-e-ink-screen-and-works-with-find-my",
+   "date": "2026-12-07"
+  },
+  "https://www.techradar.com/phones/xiaomi-phones/forget-the-xiaomi-18-pro-max-the-standard-model-could-be-even-more-exciting-and-its-launching-soon": {
+   "source": "TechRadar",
+   "title": "The Xiaomi 18 could offer Pro-level photography at a lower price point — and it's landing soon",
+   "link": "https://www.techradar.com/phones/xiaomi-phones/forget-the-xiaomi-18-pro-max-the-standard-model-could-be-even-more-exciting-and-its-launching-soon",
+   "date": "2026-12-07"
+  },
+  "https://www.techradar.com/phones/android/google-just-dropped-android-18-beta-1-heres-how-to-get-started-with-it-and-when-the-full-update-will-be-launching": {
+   "source": "TechRadar",
+   "title": "Google just dropped Android 18 beta 1 — here's how to get started",
+   "link": "https://www.techradar.com/phones/android/google-just-dropped-android-18-beta-1-heres-how-to-get-started-with-it-and-when-the-full-update-will-be-launching",
+   "date": "2026-12-06"
+  },
+  "https://www.techradar.com/phones/network-providers/starlink-mobile-could-hit-500-million-users-by-2030-report-tips-6g-dominance-as-at-and-t-flags-risk-in-spacexs-usd8bn-spectrum-deal": {
+   "source": "TechRadar",
+   "title": "AT&T tells the FCC that SpaceX's $8bn mobile spectrum deal is a big 'risk'",
+   "link": "https://www.techradar.com/phones/network-providers/starlink-mobile-could-hit-500-million-users-by-2030-report-tips-6g-dominance-as-at-and-t-flags-risk-in-spacexs-usd8bn-spectrum-deal",
+   "date": "2026-12-04"
+  },
+  "https://www.techradar.com/computing/websites-apps/apple-reveals-the-17-must-download-apps-and-games-of-2026-including-a-delightful-iphone-camera-app": {
+   "source": "TechRadar",
+   "title": "Apple reveals the 17 must-download apps and games of 2026",
+   "link": "https://www.techradar.com/computing/websites-apps/apple-reveals-the-17-must-download-apps-and-games-of-2026-including-a-delightful-iphone-camera-app",
+   "date": "2026-12-03"
+  },
+  "https://www.techradar.com/phones/phone-accessories/my-5-star-airtags-2-are-still-on-sale-for-cyber-monday-and-i-cant-think-of-a-better-or-now-more-affordable-way-to-keep-track-of-your-stuff": {
+   "source": "TechRadar",
+   "title": "AirTags 2 are better than the original, especially when they're on sale for Cyber Monday",
+   "link": "https://www.techradar.com/phones/phone-accessories/my-5-star-airtags-2-are-still-on-sale-for-cyber-monday-and-i-cant-think-of-a-better-or-now-more-affordable-way-to-keep-track-of-your-stuff",
+   "date": "2026-11-30"
+  },
+  "https://www.techradar.com/phones/google-pixel-phones/tired-of-smartphone-camera-bumps-this-cyber-monday-deal-on-the-budget-google-pixel-10a-is-flat-out-worth-it": {
+   "source": "TechRadar",
+   "title": "You won't find a flatter phone or a better Cyber Monday deal than the Google Pixel 10a",
+   "link": "https://www.techradar.com/phones/google-pixel-phones/tired-of-smartphone-camera-bumps-this-cyber-monday-deal-on-the-budget-google-pixel-10a-is-flat-out-worth-it",
+   "date": "2026-11-30"
+  },
+  "https://www.techradar.com/seasonal-sales/cyber-monday-phone-deals-november-30": {
+   "source": "TechRadar",
+   "title": "Cyber Monday phone deals: 40 top offers on iPhones, Pixels, Galaxy phones, and more",
+   "link": "https://www.techradar.com/seasonal-sales/cyber-monday-phone-deals-november-30",
+   "date": "2026-11-30"
+  },
+  "https://www.techradar.com/phones/phone-accessories/ive-tested-over-30-wireless-chargers-and-this-whimsical-macaron-inspired-3-in-1-pad-from-anker-quickly-became-my-go-to-for-traveling-and-its-got-a-sweet-discount-this-cyber-monday": {
+   "source": "TechRadar",
+   "title": "I've tested over 30 wireless chargers, and this whimsical macaron-inspired 3-in-1 pad from Anker quickly became my go-to for traveling — and it’s got a sweet discount this Cyber Monday",
+   "link": "https://www.techradar.com/phones/phone-accessories/ive-tested-over-30-wireless-chargers-and-this-whimsical-macaron-inspired-3-in-1-pad-from-anker-quickly-became-my-go-to-for-traveling-and-its-got-a-sweet-discount-this-cyber-monday",
+   "date": "2026-11-30"
+  },
+  "https://www.techradar.com/phones/these-cyber-monday-samsung-deals-on-the-galaxy-s26-ultra-and-galaxy-s26-are-the-best-ive-ever-seen-but-theyre-ending-soon": {
+   "source": "TechRadar",
+   "title": "These record-low Samsung Galaxy S26 prices are the best Cyber Monday deals I've seen so far",
+   "link": "https://www.techradar.com/phones/these-cyber-monday-samsung-deals-on-the-galaxy-s26-ultra-and-galaxy-s26-are-the-best-ive-ever-seen-but-theyre-ending-soon",
+   "date": "2026-11-30"
+  },
+  "https://www.techradar.com/phones/the-fairphone-6-plus-just-dropped-to-its-lowest-ever-price-and-got-android-17-in-the-process": {
+   "source": "TechRadar",
+   "title": "The Fairphone 6 Plus just dropped to its lowest-ever price — and got Android 17 in the process",
+   "link": "https://www.techradar.com/phones/the-fairphone-6-plus-just-dropped-to-its-lowest-ever-price-and-got-android-17-in-the-process",
+   "date": "2026-11-30"
+  },
+  "https://www.techradar.com/phones/iphone/cyber-monday-iphone-deals-2026-november-30": {
+   "source": "TechRadar",
+   "title": "Cyber Monday iPhone deals: record-low prices on iPhone 17 Pro, plus big iPhone 18 Pro deals",
+   "link": "https://www.techradar.com/phones/iphone/cyber-monday-iphone-deals-2026-november-30",
+   "date": "2026-11-30"
+  },
+  "https://www.techradar.com/computing/windows/microsoft-fixed-a-lot-of-windows-11-problems-this-year-but-it-needs-to-do-these-5-things-to-win-me-over-in-2027": {
+   "source": "TechRadar",
+   "title": "Microsoft's push to fix Windows 11 needs to address these 5 things in 2027",
+   "link": "https://www.techradar.com/computing/windows/microsoft-fixed-a-lot-of-windows-11-problems-this-year-but-it-needs-to-do-these-5-things-to-win-me-over-in-2027",
+   "date": "2026-12-26"
+  },
+  "https://www.techradar.com/computing/laptops/unboxed-a-new-gaming-laptop-for-christmas-here-are-7-things-i-do-before-i-install-any-games": {
+   "source": "TechRadar",
+   "title": "Unboxed a new gaming laptop for Christmas? Here are 7 things I do before I install any games",
+   "link": "https://www.techradar.com/computing/laptops/unboxed-a-new-gaming-laptop-for-christmas-here-are-7-things-i-do-before-i-install-any-games",
+   "date": "2026-12-25"
+  },
+  "https://www.techradar.com/computing/cyber-security/how-to-secure-your-new-christmas-gadgets-locking-down-smart-home-gear-phones-and-home-networks-before-day-one": {
+   "source": "TechRadar",
+   "title": "How to secure your new Christmas gadgets — secure your smart home gear, phones, and home networks",
+   "link": "https://www.techradar.com/computing/cyber-security/how-to-secure-your-new-christmas-gadgets-locking-down-smart-home-gear-phones-and-home-networks-before-day-one",
+   "date": "2026-12-25"
+  },
+  "https://www.techradar.com/computing/gaming-laptops/save-usd2-260-on-this-rtx-500-laptop-hpzbook-8-g2i-has-16-core-core-ultra-7-48gb-ram-and-pcie-5-0-ssd-for-just-usd2-099-but-the-deal-ends-in-12-hours": {
+   "source": "TechRadar",
+   "title": "Save $2,260 on this RTX 500 laptop — HPZBook 8 G2i has 16-core Core Ultra 7, 48GB RAM and PCIe 5.0 SSD for just $2,099 but the deal ends in 12 hours",
+   "link": "https://www.techradar.com/computing/gaming-laptops/save-usd2-260-on-this-rtx-500-laptop-hpzbook-8-g2i-has-16-core-core-ultra-7-48gb-ram-and-pcie-5-0-ssd-for-just-usd2-099-but-the-deal-ends-in-12-hours",
+   "date": "2026-12-24"
+  },
+  "https://www.techradar.com/pro/security/buying-last-minute-gift-cards-as-christmas-presents-watch-out-for-this-devious-scam-spoofing-some-big-retailers": {
+   "source": "TechRadar",
+   "title": "Buying last-minute gift cards as Christmas presents? Watch out for this devious scam spoofing some big retailers",
+   "link": "https://www.techradar.com/pro/security/buying-last-minute-gift-cards-as-christmas-presents-watch-out-for-this-devious-scam-spoofing-some-big-retailers",
+   "date": "2026-12-24"
+  },
+  "https://www.techradar.com/pro/security/digicert-website-hit-in-supply-chain-attack-hackers-use-credit-card-skimmer-to-plant-malicious-code-which-stole-payment-card-data": {
+   "source": "TechRadar",
+   "title": "DigiCert website hit in supply chain attack — hackers use credit card skimmer to plant malicious code which stole payment card data",
+   "link": "https://www.techradar.com/pro/security/digicert-website-hit-in-supply-chain-attack-hackers-use-credit-card-skimmer-to-plant-malicious-code-which-stole-payment-card-data",
+   "date": "2026-12-24"
+  },
+  "https://www.techradar.com/pro/security/designed-to-hit-every-day-iphone-users-experts-warn-iphone-exploit-kits-used-to-hijack-instagram-and-telegram-accounts": {
+   "source": "TechRadar",
+   "title": "Designed to 'hit every day iPhone users': Experts warn iPhone exploit kits used to hijack Instagram and Telegram accounts",
+   "link": "https://www.techradar.com/pro/security/designed-to-hit-every-day-iphone-users-experts-warn-iphone-exploit-kits-used-to-hijack-instagram-and-telegram-accounts",
+   "date": "2026-12-24"
+  },
+  "https://www.techradar.com/pro/security/ikea-confirms-some-customer-details-exposed-following-data-breach-at-third-party-provider": {
+   "source": "TechRadar",
+   "title": "IKEA confirms some customer details exposed following data breach at third-party provider",
+   "link": "https://www.techradar.com/pro/security/ikea-confirms-some-customer-details-exposed-following-data-breach-at-third-party-provider",
+   "date": "2026-12-24"
+  },
+  "https://www.techradar.com/computing/computer-gaming-accessories/will-the-ps6-have-a-controller-with-negative-latency-a-sony-patent-suggests-it-could-thanks-to-ai-and-magnets": {
+   "source": "TechRadar",
+   "title": "Will the PS6 have a controller with ‘negative latency’? A Sony patent suggests it could, thanks to AI and magnets",
+   "link": "https://www.techradar.com/computing/computer-gaming-accessories/will-the-ps6-have-a-controller-with-negative-latency-a-sony-patent-suggests-it-could-thanks-to-ai-and-magnets",
+   "date": "2026-12-24"
+  },
+  "https://www.techradar.com/pro/security/1password-drops-linux-computers-following-data-breach-caused-by-fake-job-interview-after-discovering-they-dont-have-the-necessary-security-tools": {
+   "source": "TechRadar",
+   "title": "1Password drops Linux computers following data breach caused by fake job interview — after discovering they don't have the necessary security tools",
+   "link": "https://www.techradar.com/pro/security/1password-drops-linux-computers-following-data-breach-caused-by-fake-job-interview-after-discovering-they-dont-have-the-necessary-security-tools",
+   "date": "2026-12-24"
+  },
+  "https://www.techradar.com/pro/proton-launches-a-free-and-private-translator-to-make-sure-your-personal-details-stay-protected-online": {
+   "source": "TechRadar",
+   "title": "Proton launches a free and private translator to make sure your personal details stay protected online",
+   "link": "https://www.techradar.com/pro/proton-launches-a-free-and-private-translator-to-make-sure-your-personal-details-stay-protected-online",
+   "date": "2026-12-23"
+  },
+  "https://www.techradar.com/computing/monitors/samsung-odyssey-g8-g80hf": {
+   "source": "TechRadar",
+   "title": "Samsung Odyssey G8 G80HF — a 5K gaming monitor that doesn't quite hit the mark",
+   "link": "https://www.techradar.com/computing/monitors/samsung-odyssey-g8-g80hf",
+   "date": "2026-12-23"
+  },
+  "https://www.techradar.com/pro/get-an-rtx-5090-laptop-for-less-than-usd3-900-lenovos-16-inch-legion-pro-7i-with-1tb-ssd-and-32gb-ram-is-now-usd1-400-cheaper-with-microsofts-25-years-of-xbox-bundle": {
+   "source": "TechRadar",
+   "title": "Get an RTX 5090 laptop for less than $3,900 — Lenovo’s 16-inch Legion Pro 7i with 1TB SSD and 32GB RAM is now $1,400 cheaper with Microsoft’s 25 years of XBOX bundle",
+   "link": "https://www.techradar.com/pro/get-an-rtx-5090-laptop-for-less-than-usd3-900-lenovos-16-inch-legion-pro-7i-with-1tb-ssd-and-32gb-ram-is-now-usd1-400-cheaper-with-microsofts-25-years-of-xbox-bundle",
+   "date": "2026-12-23"
+  },
+  "https://www.techradar.com/pro/security/finishing-work-for-christmas-just-make-sure-you-dont-fall-for-one-of-these-last-minute-phishing-scams": {
+   "source": "TechRadar",
+   "title": "Finishing work for Christmas? Just make sure you don't fall for one of these last-minute phishing scams",
+   "link": "https://www.techradar.com/pro/security/finishing-work-for-christmas-just-make-sure-you-dont-fall-for-one-of-these-last-minute-phishing-scams",
+   "date": "2026-12-23"
+  },
+  "https://www.techradar.com/pro/security/guitar-center-black-friday-data-breach-sees-more-than-4-3-million-customers-have-info-stolen": {
+   "source": "TechRadar",
+   "title": "Guitar Center Black Friday data breach sees more than 4.3 million customers have info stolen",
+   "link": "https://www.techradar.com/pro/security/guitar-center-black-friday-data-breach-sees-more-than-4-3-million-customers-have-info-stolen",
+   "date": "2026-12-23"
+  },
+  "https://www.techradar.com/pro/grab-an-usd800-saving-on-this-rtx-5070-ti-acer-creator-laptop-for-christmas-with-ryzen-ai-cpu-usd1-600-16-inch-rig-gets-16gb-ddr5-4-67-megapixel-screen": {
+   "source": "TechRadar",
+   "title": "Grab an $800 saving on this RTX 5070 Ti Acer creator laptop for Christmas with Ryzen AI CPU — $1,600 16-inch rig gets 16GB DDR5, 4.67-megapixel screen",
+   "link": "https://www.techradar.com/pro/grab-an-usd800-saving-on-this-rtx-5070-ti-acer-creator-laptop-for-christmas-with-ryzen-ai-cpu-usd1-600-16-inch-rig-gets-16gb-ddr5-4-67-megapixel-screen",
+   "date": "2026-12-23"
+  },
+  "https://www.techradar.com/pro/security/vercel-pulls-over-9-000-malicious-top-rated-ai-skills-it-found-stealing-windows-credentials": {
+   "source": "TechRadar",
+   "title": "Vercel pulls over 9,000 malicious 'top rated' AI skills it found stealing Windows credentials",
+   "link": "https://www.techradar.com/pro/security/vercel-pulls-over-9-000-malicious-top-rated-ai-skills-it-found-stealing-windows-credentials",
+   "date": "2026-12-23"
+  },
+  "https://www.techradar.com/computing/windows/winrust-is-a-turbo-button-for-windows-11-that-speeds-up-search-by-185x-and-lowers-ram-use-by-87-percent-which-is-pretty-incredible-but-there-are-catches": {
+   "source": "TechRadar",
+   "title": "WinRust speeds up Windows 11's search by 185x and lowers RAM use by 87%",
+   "link": "https://www.techradar.com/computing/windows/winrust-is-a-turbo-button-for-windows-11-that-speeds-up-search-by-185x-and-lowers-ram-use-by-87-percent-which-is-pretty-incredible-but-there-are-catches",
+   "date": "2026-12-23"
+  },
+  "https://www.techradar.com/pro/security/usps-confirms-cyberattack-after-criminals-steal-data-but-dont-worry-itll-keep-working-during-christmas": {
+   "source": "TechRadar",
+   "title": "USPS confirms cyberattack after criminals steal data — but don't worry, it'll keep working during Christmas",
+   "link": "https://www.techradar.com/pro/security/usps-confirms-cyberattack-after-criminals-steal-data-but-dont-worry-itll-keep-working-during-christmas",
+   "date": "2026-12-23"
+  },
+  "https://www.techradar.com/pro/apple-starts-shipping-its-first-us-made-mac-minis-in-what-it-says-marks-a-new-chapter-in-its-american-manufacturing": {
+   "source": "TechRadar",
+   "title": "Apple starts shipping its first US-made Mac Minis in what it says marks 'a new chapter' in its American manufacturing",
+   "link": "https://www.techradar.com/pro/apple-starts-shipping-its-first-us-made-mac-minis-in-what-it-says-marks-a-new-chapter-in-its-american-manufacturing",
+   "date": "2026-12-22"
+  },
+  "https://www.techradar.com/pro/security/lastpass-warns-users-a-dangerous-new-phishing-attack-is-now-targeting-master-passwords": {
+   "source": "TechRadar",
+   "title": "LastPass warns users a dangerous new phishing attack is now targeting master passwords",
+   "link": "https://www.techradar.com/pro/security/lastpass-warns-users-a-dangerous-new-phishing-attack-is-now-targeting-master-passwords",
+   "date": "2026-12-22"
+  },
+  "https://www.techradar.com/computing/memory/ddr5-ram-is-still-getting-pricier-somehow-but-a-new-report-shows-its-at-least-leveling-off-lending-hope-to-the-more-positive-forecasts-on-2027": {
+   "source": "TechRadar",
+   "title": "DDR5 RAM is still getting pricier somehow — but it's at least levelling off",
+   "link": "https://www.techradar.com/computing/memory/ddr5-ram-is-still-getting-pricier-somehow-but-a-new-report-shows-its-at-least-leveling-off-lending-hope-to-the-more-positive-forecasts-on-2027",
+   "date": "2026-12-22"
+  },
+  "https://www.techradar.com/pro/security/nestle-data-breach-hits-user-accounts-over-1-million-apparently-have-information-leaked": {
+   "source": "TechRadar",
+   "title": "Nestlé data breach hits user accounts, over 1 million apparently have information leaked",
+   "link": "https://www.techradar.com/pro/security/nestle-data-breach-hits-user-accounts-over-1-million-apparently-have-information-leaked",
+   "date": "2026-12-22"
+  },
+  "https://www.techradar.com/pro/security/major-data-breach-at-sugarbabies-dating-website-exposes-2-2-million-records-leak-mainly-reveals-photos-and-video-files": {
+   "source": "TechRadar",
+   "title": "Major data breach at SugarBabies dating website exposes 2.2 million records — leak mainly reveals photos and video files",
+   "link": "https://www.techradar.com/pro/security/major-data-breach-at-sugarbabies-dating-website-exposes-2-2-million-records-leak-mainly-reveals-photos-and-video-files",
+   "date": "2026-12-22"
+  },
+  "https://www.techradar.com/pro/security/eurostar-confirms-pre-christmas-data-breach-admits-some-passenger-data-stolen": {
+   "source": "TechRadar",
+   "title": "Eurostar confirms pre-Christmas data breach, admits some passenger data stolen",
+   "link": "https://www.techradar.com/pro/security/eurostar-confirms-pre-christmas-data-breach-admits-some-passenger-data-stolen",
+   "date": "2026-12-22"
+  },
+  "https://www.techradar.com/computing/memory/as-ram-prices-continue-to-exact-a-heavy-toll-one-retailer-is-using-a-new-tactic-for-its-gaming-pcs-refurbished-memory-sticks": {
+   "source": "TechRadar",
+   "title": "A retailer is keeping down the cost of gaming PCs by using refurbished RAM",
+   "link": "https://www.techradar.com/computing/memory/as-ram-prices-continue-to-exact-a-heavy-toll-one-retailer-is-using-a-new-tactic-for-its-gaming-pcs-refurbished-memory-sticks",
+   "date": "2026-12-22"
+  },
+  "https://www.techradar.com/pro/security/expecting-a-dhl-christmas-delivery-make-sure-you-arent-falling-victim-to-this-devious-phishing-scam": {
+   "source": "TechRadar",
+   "title": "Expecting a Christmas DHL delivery? Make sure you aren't falling victim to this devious phishing scam",
+   "link": "https://www.techradar.com/pro/security/expecting-a-dhl-christmas-delivery-make-sure-you-arent-falling-victim-to-this-devious-phishing-scam",
+   "date": "2026-12-21"
+  },
+  "https://www.techradar.com/pro/security/expert-warns-fake-meta-muse-apps-on-apple-app-store-are-stealing-facebook-accounts": {
+   "source": "TechRadar",
+   "title": "Expert warns fake Meta Muse apps on Apple App store are stealing Facebook accounts",
+   "link": "https://www.techradar.com/pro/security/expert-warns-fake-meta-muse-apps-on-apple-app-store-are-stealing-facebook-accounts",
+   "date": "2026-12-21"
+  },
+  "https://www.techradar.com/pro/security/hackers-are-replying-to-openai-and-anthropic-bug-reports-on-github-with-tailored-fake-fixes-which-trick-users-into-running-malware": {
+   "source": "TechRadar",
+   "title": "Hackers are replying to OpenAI and Anthropic bug reports on GitHub with tailored fake fixes which trick users into running malware",
+   "link": "https://www.techradar.com/pro/security/hackers-are-replying-to-openai-and-anthropic-bug-reports-on-github-with-tailored-fake-fixes-which-trick-users-into-running-malware",
+   "date": "2026-12-21"
+  },
+  "https://www.techradar.com/computing/browsers/someone-got-nvidia-dlss-5-working-automatically-on-web-browser-games-and-it-looks-seriously-impressive": {
+   "source": "TechRadar",
+   "title": "Someone got DLSS 5 working automatically on web-browser games — and it looks seriously impressive",
+   "link": "https://www.techradar.com/computing/browsers/someone-got-nvidia-dlss-5-working-automatically-on-web-browser-games-and-it-looks-seriously-impressive",
+   "date": "2026-12-21"
+  },
+  "https://www.techradar.com/pro/security/konami-data-breach-details-revealed-japanese-gaming-giant-says-2-24-million-accounts-dating-back-to-2003-impacted": {
+   "source": "TechRadar",
+   "title": "Konami data breach details revealed — Japanese gaming giant says 2.24 million accounts dating back to 2003 impacted",
+   "link": "https://www.techradar.com/pro/security/konami-data-breach-details-revealed-japanese-gaming-giant-says-2-24-million-accounts-dating-back-to-2003-impacted",
+   "date": "2026-12-21"
+  },
+  "https://www.techradar.com/tech/dont-give-someone-a-tech-support-headache-for-christmas-heres-how-to-pick-a-gadget-theyll-actually-enjoy-using": {
+   "source": "TechRadar",
+   "title": "Don't give someone a tech-support headache for Christmas — here's how to pick a gadget they'll actually enjoy using",
+   "link": "https://www.techradar.com/tech/dont-give-someone-a-tech-support-headache-for-christmas-heres-how-to-pick-a-gadget-theyll-actually-enjoy-using",
+   "date": "2026-12-21"
+  },
+  "https://www.techradar.com/pro/security/these-figures-are-a-wake-up-call-2026-is-set-to-be-the-worst-year-for-cyberattacks-featuring-personal-data-heres-how-to-stay-protected": {
+   "source": "TechRadar",
+   "title": "'These figures are a wake-up call': 2026 is set to be the worst year for cyberattacks featuring personal data — here's how to stay protected",
+   "link": "https://www.techradar.com/pro/security/these-figures-are-a-wake-up-call-2026-is-set-to-be-the-worst-year-for-cyberattacks-featuring-personal-data-heres-how-to-stay-protected",
+   "date": "2026-12-21"
+  },
+  "https://www.techradar.com/pro/pretty-soon-were-going-to-have-to-grow-software-quote-of-the-day-by-computer-scientist-alan-kay-on-predicting-todays-self-healing-systems": {
+   "source": "TechRadar",
+   "title": "\"Pretty soon we're going to have to grow software\": Quote of the day by computer scientist Alan Kay",
+   "link": "https://www.techradar.com/pro/pretty-soon-were-going-to-have-to-grow-software-quote-of-the-day-by-computer-scientist-alan-kay-on-predicting-todays-self-healing-systems",
+   "date": "2026-12-20"
+  },
+  "https://www.techradar.com/computing/gaming-pcs/acer-predator-atlas-8": {
+   "source": "TechRadar",
+   "title": "Acer Predator Atlas 8 review: a hell of a handheld, but with a hefty price",
+   "link": "https://www.techradar.com/computing/gaming-pcs/acer-predator-atlas-8",
+   "date": "2026-12-19"
+  },
+  "https://www.techradar.com/pro/macbook-neo-sales-help-apple-back-to-the-uss-largest-pc-maker-but-global-sales-are-still-set-to-plummet-in-2027-experts-warn": {
+   "source": "TechRadar",
+   "title": "MacBook Neo sales help Apple back to the US's largest PC maker — but global sales are still set to plummet in 2027, experts warn",
+   "link": "https://www.techradar.com/pro/macbook-neo-sales-help-apple-back-to-the-uss-largest-pc-maker-but-global-sales-are-still-set-to-plummet-in-2027-experts-warn",
+   "date": "2026-12-18"
+  },
+  "https://www.techradar.com/pro/security/hackers-claim-they-stole-102-million-records-from-amazon-but-the-company-says-it-hasnt-seen-any-breaches": {
+   "source": "TechRadar",
+   "title": "Hackers claim they stole 102 million records from Amazon — but the company says it hasn't seen any breaches",
+   "link": "https://www.techradar.com/pro/security/hackers-claim-they-stole-102-million-records-from-amazon-but-the-company-says-it-hasnt-seen-any-breaches",
+   "date": "2026-12-18"
+  },
+  "https://www.techradar.com/pro/security/1password-says-its-recent-security-breach-was-caused-by-an-employee-accepting-a-fake-job-interview": {
+   "source": "TechRadar",
+   "title": "1Password says its recent security breach was caused by an employee accepting a fake job interview",
+   "link": "https://www.techradar.com/pro/security/1password-says-its-recent-security-breach-was-caused-by-an-employee-accepting-a-fake-job-interview",
+   "date": "2026-12-18"
+  },
+  "https://www.techradar.com/pro/security/booking-com-says-third-party-data-breach-could-have-led-to-some-customer-details-being-breached-including-id-details": {
+   "source": "TechRadar",
+   "title": "Booking.com says third-party data breach could have led to some customer details being breached, including ID details",
+   "link": "https://www.techradar.com/pro/security/booking-com-says-third-party-data-breach-could-have-led-to-some-customer-details-being-breached-including-id-details",
+   "date": "2026-12-18"
+  },
+  "https://www.techradar.com/pro/security/php-security-fears-emerge-again-patch-these-five-critical-flaws-or-face-serious-consequences-experts-warn": {
+   "source": "TechRadar",
+   "title": "PHP security fears emerge again — patch these five critical flaws or face serious consequences, experts warn",
+   "link": "https://www.techradar.com/pro/security/php-security-fears-emerge-again-patch-these-five-critical-flaws-or-face-serious-consequences-experts-warn",
+   "date": "2026-12-18"
+  },
+  "https://www.techradar.com/computing/memory/there-are-tentative-signs-of-ram-and-ssd-prices-dropping-and-these-encouraging-hints-are-very-welcome-even-if-its-still-early-days": {
+   "source": "TechRadar",
+   "title": "A light at the end of the tunnel? There are tentative signs of RAM and SSD prices dropping",
+   "link": "https://www.techradar.com/computing/memory/there-are-tentative-signs-of-ram-and-ssd-prices-dropping-and-these-encouraging-hints-are-very-welcome-even-if-its-still-early-days",
+   "date": "2026-12-18"
+  },
+  "https://www.techradar.com/pro/security/czech-government-shuts-down-key-it-systems-to-contain-possible-cyberattack": {
+   "source": "TechRadar",
+   "title": "Czech government shuts down key IT systems as another European nation hit by possible cyberattack",
+   "link": "https://www.techradar.com/pro/security/czech-government-shuts-down-key-it-systems-to-contain-possible-cyberattack",
+   "date": "2026-12-18"
+  },
+  "https://www.techradar.com/pro/nearly-all-firms-are-failing-to-properly-govern-their-ai-agents-experts-warn-you-are-handing-over-the-keys-to-the-kingdom-without-any-supervision": {
+   "source": "TechRadar",
+   "title": "Nearly all firms are failing to properly govern their AI agents — experts warn 'you are handing over the keys to the kingdom without any supervision'",
+   "link": "https://www.techradar.com/pro/nearly-all-firms-are-failing-to-properly-govern-their-ai-agents-experts-warn-you-are-handing-over-the-keys-to-the-kingdom-without-any-supervision",
+   "date": "2026-12-18"
+  },
+  "https://www.techradar.com/computing/windows/this-option-reinstalls-your-current-version-of-windows-11-microsoft-advises-full-system-repair-to-fix-december-update-failing-to-install-which-is-highly-unusual-but-you-shouldnt-panic": {
+   "source": "TechRadar",
+   "title": "Microsoft advises Windows 11 reinstall to fix update fails, but don't panic",
+   "link": "https://www.techradar.com/computing/windows/this-option-reinstalls-your-current-version-of-windows-11-microsoft-advises-full-system-repair-to-fix-december-update-failing-to-install-which-is-highly-unusual-but-you-shouldnt-panic",
+   "date": "2026-12-18"
+  },
+  "https://www.techradar.com/pro/acemagic-f9a-mini-pc-review": {
+   "source": "TechRadar",
+   "title": "Acemagic F9A review: A Strix Halo mini PC with 128GB of memory, an OCuLink port and a price that looks almost sensible",
+   "link": "https://www.techradar.com/pro/acemagic-f9a-mini-pc-review",
+   "date": "2026-12-18"
+  },
+  "https://www.techradar.com/computing/mice/razer-deathadder-v4-pro-carbon-fiber-edition-review": {
+   "source": "TechRadar",
+   "title": "Razer DeathAdder V4 Pro Carbon Fiber Edition review: a seriously capable and seriously expensive gaming mouse",
+   "link": "https://www.techradar.com/computing/mice/razer-deathadder-v4-pro-carbon-fiber-edition-review",
+   "date": "2026-12-18"
+  },
+  "https://www.techradar.com/pro/security/shoppers-complain-their-gift-card-balances-are-being-leeched-away-before-christmas-following-cyberattack-at-key-provider": {
+   "source": "TechRadar",
+   "title": "Shoppers complain their gift card balances are being leeched away before Christmas following cyberattack at key provider",
+   "link": "https://www.techradar.com/pro/security/shoppers-complain-their-gift-card-balances-are-being-leeched-away-before-christmas-following-cyberattack-at-key-provider",
+   "date": "2026-12-17"
+  },
+  "https://www.techradar.com/pro/security/crypto-thefts-hit-a-new-high-as-north-korean-hackers-steal-a-record-usd7-4-billion-in-2026-and-experts-warn-worse-could-be-coming-soon": {
+   "source": "TechRadar",
+   "title": "Crypto thefts hit a new high as North Korean hackers steal a record $7.4 billion in 2026 — and experts warn worse could be coming soon",
+   "link": "https://www.techradar.com/pro/security/crypto-thefts-hit-a-new-high-as-north-korean-hackers-steal-a-record-usd7-4-billion-in-2026-and-experts-warn-worse-could-be-coming-soon",
+   "date": "2026-12-17"
+  },
+  "https://www.techradar.com/pro/hps-omnibook-7-laptop-with-an-intel-core-9-270h-cpu-32gb-of-ddr5-memory-and-2tb-ssd-gets-a-massive-usd1-200-price-cut": {
+   "source": "TechRadar",
+   "title": "HP's OmniBook 7 laptop with 32GB of DDR5 RAM and a 2TB SSD gets a whopping $1,200 price cut",
+   "link": "https://www.techradar.com/pro/hps-omnibook-7-laptop-with-an-intel-core-9-270h-cpu-32gb-of-ddr5-memory-and-2tb-ssd-gets-a-massive-usd1-200-price-cut",
+   "date": "2026-12-17"
+  }
+ }
+}
