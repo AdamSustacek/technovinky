@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "status": [
   "Živě.cz: CHYBA zakázáno v robots.txt",
   "Cnews.cz: 10",
@@ -25,8 +25,13 @@
    "laptop": {
     "name": "MacBook Pro",
     "sources": 1,
-    "count": 1,
+    "count": 2,
     "links": [
+     {
+      "source": "Engadget",
+      "title": "These 5 MacBook Pro settings can help boost your productivity",
+      "link": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/"
+     },
      {
       "source": "Engadget",
       "title": "How to stop the endless spinning wheel on your MacBook Pro",
@@ -1410,6 +1415,258 @@
    "title": "2027 could be the wildest tech year ever and I just hope we survive it",
    "link": "https://www.techradar.com/computing/virtual-reality-augmented-reality/2027-could-be-the-wildest-tech-year-ever-and-i-just-hope-we-survive-it",
    "date": "2026-12-28"
+  },
+  "https://www.cnews.cz/clanky/kde-na-silvestra-nesmite-v-cesku-odpalovat-ohnostroje-nova-mapa-ukazuje-zakonne-zony-i-obecni-vyhlasky/?utm_source=rss&utm_medium=text&utm_campaign=rss": {
+   "source": "Cnews.cz",
+   "title": "Kde na Silvestra nesmíte v Česku odpalovat ohňostroje? Nová mapa ukazuje zákonné zóny i obecní vyhlášky",
+   "link": "https://www.cnews.cz/clanky/kde-na-silvestra-nesmite-v-cesku-odpalovat-ohnostroje-nova-mapa-ukazuje-zakonne-zony-i-obecni-vyhlasky/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+   "date": "2026-12-30"
+  },
+  "https://www.cnews.cz/clanky/google-chrome-ma-povest-zrouta-pameti-i-kdyz-ne-vzdy-pravem-takto-ho-jednoduse-zkrotite/?utm_source=rss&utm_medium=text&utm_campaign=rss": {
+   "source": "Cnews.cz",
+   "title": "Google Chrome má pověst žrouta paměti, i když ne vždy právem. Takto ho jednoduše zkrotíte",
+   "link": "https://www.cnews.cz/clanky/google-chrome-ma-povest-zrouta-pameti-i-kdyz-ne-vzdy-pravem-takto-ho-jednoduse-zkrotite/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+   "date": "2026-12-30"
+  },
+  "https://www.cnews.cz/clanky/poslusne-hlasim-svejk-ma-vlastni-hru-ceskou-pixelovou-adventuru-si-zahrajete-zdarma-i-v-prohlizeci/?utm_source=rss&utm_medium=text&utm_campaign=rss": {
+   "source": "Cnews.cz",
+   "title": "Poslušně hlásím, Švejk má vlastní hru. Českou pixelovou adventuru si zahrajete zdarma i v prohlížeči",
+   "link": "https://www.cnews.cz/clanky/poslusne-hlasim-svejk-ma-vlastni-hru-ceskou-pixelovou-adventuru-si-zahrajete-zdarma-i-v-prohlizeci/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+   "date": "2026-12-30"
+  },
+  "https://www.cnews.cz/clanky/hra-zdarma-epic-games-store-rozdava-sandboxovou-survival-hru-od-autoru-legendarnich-worms-jen-24-hodin/?utm_source=rss&utm_medium=text&utm_campaign=rss": {
+   "source": "Cnews.cz",
+   "title": "Hra zdarma: Epic Games Store rozdává sandboxovou survival hru od autorů legendárních Worms. Jen 24 hodin",
+   "link": "https://www.cnews.cz/clanky/hra-zdarma-epic-games-store-rozdava-sandboxovou-survival-hru-od-autoru-legendarnich-worms-jen-24-hodin/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+   "date": "2026-12-29"
+  },
+  "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature": {
+   "source": "The Verge",
+   "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+   "link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+   "date": "2026-12-30"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": {
+   "source": "The Verge",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "date": "2026-12-29"
+  },
+  "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard": {
+   "source": "The Verge",
+   "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+   "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+   "date": "2026-12-29"
+  },
+  "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review": {
+   "source": "The Verge",
+   "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+   "link": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+   "date": "2026-12-29"
+  },
+  "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks": {
+   "source": "The Verge",
+   "title": "A new app tries to redefine your relationship with phone calls",
+   "link": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+   "date": "2026-12-29"
+  },
+  "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training": {
+   "source": "The Verge",
+   "title": "PlayStation has been training AI on your personal data for months",
+   "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "date": "2026-12-29"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop": {
+   "source": "The Verge",
+   "title": "Claude’s office suite is a logical step toward workplace slopification",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+   "date": "2026-12-29"
+  },
+  "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers": {
+   "source": "The Verge",
+   "title": "A guide to Congress’ big plans for Big Tech",
+   "link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "date": "2026-12-29"
+  },
+  "https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/": {
+   "source": "Engadget",
+   "title": "Trump's paid access to Truth Social posts could be unconstitutional, judge says",
+   "link": "https://www.engadget.com/2359775/truth-social-federal-court-ruling-likely-violates-constitution/",
+   "date": "2026-12-30"
+  },
+  "https://www.engadget.com/2355973/how-to-block-websites-on-chrome/": {
+   "source": "Engadget",
+   "title": "How to block any website on Chrome",
+   "link": "https://www.engadget.com/2355973/how-to-block-websites-on-chrome/",
+   "date": "2026-12-30"
+  },
+  "https://www.engadget.com/2354142/reason-why-usb-ports-white/": {
+   "source": "Engadget",
+   "title": "The reason why some USB ports are white",
+   "link": "https://www.engadget.com/2354142/reason-why-usb-ports-white/",
+   "date": "2026-12-30"
+  },
+  "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/": {
+   "source": "Engadget",
+   "title": "What Apple's iCloud link checks could mean for your security",
+   "link": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/",
+   "date": "2026-12-29"
+  },
+  "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/": {
+   "source": "Engadget",
+   "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
+   "link": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+   "date": "2026-12-29"
+  },
+  "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/": {
+   "source": "Engadget",
+   "title": "How long is a new Samsung Galaxy phone actually supposed to last?",
+   "link": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/",
+   "date": "2026-12-29"
+  },
+  "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/": {
+   "source": "Engadget",
+   "title": "These 5 MacBook Pro settings can help boost your productivity",
+   "link": "https://www.engadget.com/2355965/macbook-pro-settings-help-boost-productivity/",
+   "date": "2026-12-29"
+  },
+  "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/": {
+   "source": "Engadget",
+   "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+   "link": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+   "date": "2026-12-29"
+  },
+  "https://www.engadget.com/2349461/why-gopro-webcam-app-wont-open-fixes/": {
+   "source": "Engadget",
+   "title": "Why your GoPro Webcam app won't open and how to fix it",
+   "link": "https://www.engadget.com/2349461/why-gopro-webcam-app-wont-open-fixes/",
+   "date": "2026-12-29"
+  },
+  "https://www.engadget.com/2355523/little-arrow-icons-meaning-android-phone/": {
+   "source": "Engadget",
+   "title": "The meaning behind the little arrow icons on your Android phone",
+   "link": "https://www.engadget.com/2355523/little-arrow-icons-meaning-android-phone/",
+   "date": "2026-12-29"
+  },
+  "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/": {
+   "source": "Engadget",
+   "title": "Samsung adds hearing aid features to some Galaxy Buds models in the US",
+   "link": "https://www.engadget.com/2359069/samsung-adds-hearing-aid-features-to-some-galaxy-buds-models-in-the-us/",
+   "date": "2026-12-29"
+  },
+  "https://www.engadget.com/2355260/what-is-considered-mid-range-cpu/": {
+   "source": "Engadget",
+   "title": "What is considered a mid-range CPU?",
+   "link": "https://www.engadget.com/2355260/what-is-considered-mid-range-cpu/",
+   "date": "2026-12-29"
+  },
+  "https://www.engadget.com/2358912/polymega-remix-review/": {
+   "source": "Engadget",
+   "title": "Polymega Remix review: Retro console emulation made easy",
+   "link": "https://www.engadget.com/2358912/polymega-remix-review/",
+   "date": "2026-12-29"
+  },
+  "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/": {
+   "source": "Engadget",
+   "title": "Here's the real reason why Apple CarPlay cuts out in some areas",
+   "link": "https://www.engadget.com/2354861/why-apple-carplay-disconnects-in-some-areas/",
+   "date": "2026-12-29"
+  },
+  "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/": {
+   "source": "Engadget",
+   "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+   "link": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+   "date": "2026-12-29"
+  },
+  "https://www.engadget.com/2358915/lg-just-unveiled-several/": {
+   "source": "Engadget",
+   "title": "New LG Gram Pro laptops just dropped ahead of CES 2027",
+   "link": "https://www.engadget.com/2358915/lg-just-unveiled-several/",
+   "date": "2026-12-29"
+  },
+  "https://www.engadget.com/2354740/serial-port-vs-parallel-port-differences/": {
+   "source": "Engadget",
+   "title": "What is the difference between a serial port and a parallel port?",
+   "link": "https://www.engadget.com/2354740/serial-port-vs-parallel-port-differences/",
+   "date": "2026-12-29"
+  },
+  "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/": {
+   "source": "Engadget",
+   "title": "Google says a hacker stole code from two of its Gemini AI models",
+   "link": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+   "date": "2026-12-29"
+  },
+  "https://www.engadget.com/2354675/best-airtag-alternatives-uses-apple-find-my-network/": {
+   "source": "Engadget",
+   "title": "The best AirTag alternative that still uses Apple's Find My network",
+   "link": "https://www.engadget.com/2354675/best-airtag-alternatives-uses-apple-find-my-network/",
+   "date": "2026-12-29"
+  },
+  "https://www.engadget.com/2354618/should-you-back-up-security-camera-external-drive/": {
+   "source": "Engadget",
+   "title": "Should you back up your security camera to an external drive?",
+   "link": "https://www.engadget.com/2354618/should-you-back-up-security-camera-external-drive/",
+   "date": "2026-12-29"
+  },
+  "https://www.techradar.com/phones/the-ram-crisis-could-make-last-years-flagship-phones-the-best-value-buys-in-2027-heres-why-the-iphone-17-pro-pixel-10-and-more-are-still-worth-considering": {
+   "source": "TechRadar",
+   "title": "Forget buying a new mid-range phone in 2027 — last year's flagships might be the smarter choice",
+   "link": "https://www.techradar.com/phones/the-ram-crisis-could-make-last-years-flagship-phones-the-best-value-buys-in-2027-heres-why-the-iphone-17-pro-pixel-10-and-more-are-still-worth-considering",
+   "date": "2026-12-29"
+  },
+  "https://www.techradar.com/phones/phone-accessories/ive-traveled-dozens-of-times-in-2026-and-this-usd26-anker-gadget-never-leaves-my-backpack": {
+   "source": "TechRadar",
+   "title": "I've used this Anker power bank for years, and I'd happily buy another at just $26",
+   "link": "https://www.techradar.com/phones/phone-accessories/ive-traveled-dozens-of-times-in-2026-and-this-usd26-anker-gadget-never-leaves-my-backpack",
+   "date": "2026-12-29"
+  },
+  "https://www.techradar.com/pro/security/google-says-hackers-stole-code-from-two-key-gemini-models-over-christmas-but-it-says-there-is-no-signs-of-model-tampering-and-user-and-customer-data-remains-safe": {
+   "source": "TechRadar",
+   "title": "Google says hackers stole code from two key Gemini models over Christmas — but it says there is 'no signs of model tampering' and user and customer data remains safe",
+   "link": "https://www.techradar.com/pro/security/google-says-hackers-stole-code-from-two-key-gemini-models-over-christmas-but-it-says-there-is-no-signs-of-model-tampering-and-user-and-customer-data-remains-safe",
+   "date": "2026-12-30"
+  },
+  "https://www.techradar.com/vpn/vpn-privacy-security/the-ai-encryption-scare-explained-what-post-quantum-vpns-and-ai-powered-censors-mean-for-your-subscription-in-2027": {
+   "source": "TechRadar",
+   "title": "The AI encryption scare, explained: what post-quantum VPNs and AI-powered censors mean for your subscription in 2027",
+   "link": "https://www.techradar.com/vpn/vpn-privacy-security/the-ai-encryption-scare-explained-what-post-quantum-vpns-and-ai-powered-censors-mean-for-your-subscription-in-2027",
+   "date": "2026-12-30"
+  },
+  "https://www.techradar.com/pro/security/that-was-enough-for-it-to-accept-us-as-admins-amazons-health-ai-agent-was-able-to-be-hijacked-with-simple-prompts-to-possibly-expose-patient-data": {
+   "source": "TechRadar",
+   "title": "'That was enough for it to accept us as admins': Amazon's Health AI agent was able to be hijacked with simple prompts to possibly expose patient data",
+   "link": "https://www.techradar.com/pro/security/that-was-enough-for-it-to-accept-us-as-admins-amazons-health-ai-agent-was-able-to-be-hijacked-with-simple-prompts-to-possibly-expose-patient-data",
+   "date": "2026-12-29"
+  },
+  "https://www.techradar.com/pro/security/this-new-security-tool-shows-users-exactly-how-cybercriminals-could-use-their-own-information-against-them": {
+   "source": "TechRadar",
+   "title": "This new security tool shows users exactly how cybercriminals could use their own information against them",
+   "link": "https://www.techradar.com/pro/security/this-new-security-tool-shows-users-exactly-how-cybercriminals-could-use-their-own-information-against-them",
+   "date": "2026-12-29"
+  },
+  "https://www.techradar.com/computing/software/the-ram-crisis-could-have-an-unexpected-upside-in-2027-better-software": {
+   "source": "TechRadar",
+   "title": "The RAM crisis could have an unexpected upside in 2027 – better software",
+   "link": "https://www.techradar.com/computing/software/the-ram-crisis-could-have-an-unexpected-upside-in-2027-better-software",
+   "date": "2026-12-29"
+  },
+  "https://www.techradar.com/pro/security/online-learning-giant-blackboard-forced-to-take-systems-offline-following-security-breach": {
+   "source": "TechRadar",
+   "title": "Online learning giant Blackboard forced to take systems offline following security breach",
+   "link": "https://www.techradar.com/pro/security/online-learning-giant-blackboard-forced-to-take-systems-offline-following-security-breach",
+   "date": "2026-12-29"
+  },
+  "https://www.techradar.com/pro/security/japanese-government-takes-some-online-services-down-following-my-number-portal-breach": {
+   "source": "TechRadar",
+   "title": "Japanese government takes some online services down following My Number Portal breach",
+   "link": "https://www.techradar.com/pro/security/japanese-government-takes-some-online-services-down-following-my-number-portal-breach",
+   "date": "2026-12-29"
+  },
+  "https://www.techradar.com/pro/security/citrix-confirms-hackers-hit-its-endpoint-management-service-stole-sensitive-data-including-credentials-and-api-keys": {
+   "source": "TechRadar",
+   "title": "Citrix confirms hackers hit its Endpoint Management service, stole sensitive data, including credentials and API keys",
+   "link": "https://www.techradar.com/pro/security/citrix-confirms-hackers-hit-its-endpoint-management-service-stole-sensitive-data-including-credentials-and-api-keys",
+   "date": "2026-12-29"
   }
  }
 }
