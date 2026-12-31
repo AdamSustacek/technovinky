@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "status": [
   "Živě.cz: CHYBA zakázáno v robots.txt",
   "Cnews.cz: 10",
@@ -80,9 +80,9 @@
   },
   "https://www.cnews.cz/clanky/jak-si-zkratit-cekani-na-jeziska-zahrajte-si-ikonicke-herni-klasiky-primo-v-prohlizeci-a-zdarma/?utm_source=rss&utm_medium=text&utm_campaign=rss": {
    "source": "Cnews.cz",
-   "title": "Jak si zkrátit čekání na Ježíška? Zahrajte si ikonické herní klasiky přímo v prohlížeči a zdarma",
+   "title": "Jak si zkrátit čekání na Silvestra? Zahrajte si ikonické herní klasiky přímo v prohlížeči a zdarma",
    "link": "https://www.cnews.cz/clanky/jak-si-zkratit-cekani-na-jeziska-zahrajte-si-ikonicke-herni-klasiky-primo-v-prohlizeci-a-zdarma/?utm_source=rss&utm_medium=text&utm_campaign=rss",
-   "date": "2026-12-24"
+   "date": "2026-12-31"
   },
   "https://www.cnews.cz/clanky/epic-games-store-rozdava-po-24-hodin-zadarmo-hru-fortune-seller-tvrdy-zivot-v-ezoterickem-kseftu/?utm_source=rss&utm_medium=text&utm_campaign=rss": {
    "source": "Cnews.cz",
@@ -1667,6 +1667,174 @@
    "title": "Citrix confirms hackers hit its Endpoint Management service, stole sensitive data, including credentials and API keys",
    "link": "https://www.techradar.com/pro/security/citrix-confirms-hackers-hit-its-endpoint-management-service-stole-sensitive-data-including-credentials-and-api-keys",
    "date": "2026-12-29"
+  },
+  "https://www.cnews.cz/clanky/epic-games-store-dava-dalsi-hru-zadarmo-k-vanocum-k-mani-je-jenom-24-hodin/?utm_source=rss&utm_medium=text&utm_campaign=rss": {
+   "source": "Cnews.cz",
+   "title": "Epic Games Store dává další hru zadarmo k Vánocům. K mání je jenom 24 hodin",
+   "link": "https://www.cnews.cz/clanky/epic-games-store-dava-dalsi-hru-zadarmo-k-vanocum-k-mani-je-jenom-24-hodin/?utm_source=rss&utm_medium=text&utm_campaign=rss",
+   "date": "2026-12-30"
+  },
+  "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas": {
+   "source": "The Verge",
+   "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+   "link": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+   "date": "2026-12-31"
+  },
+  "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement": {
+   "source": "The Verge",
+   "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+   "link": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+   "date": "2026-12-30"
+  },
+  "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": {
+   "source": "The Verge",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "date": "2026-12-30"
+  },
+  "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on": {
+   "source": "The Verge",
+   "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+   "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+   "date": "2026-12-30"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing": {
+   "source": "The Verge",
+   "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+   "date": "2026-12-30"
+  },
+  "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/": {
+   "source": "Engadget",
+   "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
+   "link": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
+   "date": "2026-12-31"
+  },
+  "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/": {
+   "source": "Engadget",
+   "title": "US lists which cybersecurity standards are most at risk from AI cracking",
+   "link": "https://www.engadget.com/2360813/us-lists-cybersecurity-standards-ai-risk/",
+   "date": "2026-12-31"
+  },
+  "https://www.engadget.com/2360764/trump-signs-death-bets-act/": {
+   "source": "Engadget",
+   "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
+   "link": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+   "date": "2026-12-31"
+  },
+  "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/": {
+   "source": "Engadget",
+   "title": "The TVs from CES 2027 that have been announced so far",
+   "link": "https://www.engadget.com/2360609/the-tvs-from-ces-2027-that-have-been-announced/",
+   "date": "2026-12-30"
+  },
+  "https://www.engadget.com/2356477/why-wind-power-isnt-practical-as-solar-home-use/": {
+   "source": "Engadget",
+   "title": "Why wind power isn't as practical as solar for home use",
+   "link": "https://www.engadget.com/2356477/why-wind-power-isnt-practical-as-solar-home-use/",
+   "date": "2026-12-30"
+  },
+  "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/": {
+   "source": "Engadget",
+   "title": "Samsung is bringing a TV-sized OLED gaming monitor to CES",
+   "link": "https://www.engadget.com/2360357/samsung-is-bringing-a-tv-sized-oled-gaming-monitor-to-ces/",
+   "date": "2026-12-30"
+  },
+  "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/": {
+   "source": "Engadget",
+   "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+   "link": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+   "date": "2026-12-30"
+  },
+  "https://www.engadget.com/2356098/kindle-scribe-vs-onyx-boox-note-writing-tablet-comparison/": {
+   "source": "Engadget",
+   "title": "Kindle Scribe vs. Onyx Boox Note: How do these writing tablets compare?",
+   "link": "https://www.engadget.com/2356098/kindle-scribe-vs-onyx-boox-note-writing-tablet-comparison/",
+   "date": "2026-12-30"
+  },
+  "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/": {
+   "source": "Engadget",
+   "title": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
+   "link": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
+   "date": "2026-12-30"
+  },
+  "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/": {
+   "source": "Engadget",
+   "title": "Why some of your sent emails keep going to spam",
+   "link": "https://www.engadget.com/2350226/why-sent-emails-go-to-spam/",
+   "date": "2026-12-30"
+  },
+  "https://www.engadget.com/2355997/will-face-id-ever-be-on-mac/": {
+   "source": "Engadget",
+   "title": "Will Face ID ever be available on Mac? (And why it isn't already)",
+   "link": "https://www.engadget.com/2355997/will-face-id-ever-be-on-mac/",
+   "date": "2026-12-30"
+  },
+  "https://www.engadget.com/2359799/if-congress-wants-to-take-on-tech-in-2027-it-has-plenty-of-homework-to-copy/": {
+   "source": "Engadget",
+   "title": "If Congress wants to take on tech in 2027, it has plenty of homework to copy",
+   "link": "https://www.engadget.com/2359799/if-congress-wants-to-take-on-tech-in-2027-it-has-plenty-of-homework-to-copy/",
+   "date": "2026-12-30"
+  },
+  "https://www.engadget.com/2359214/grado-gw200-review/": {
+   "source": "Engadget",
+   "title": "Grado GW200 review: Open-back sound that sizzles, with the usual caveats",
+   "link": "https://www.engadget.com/2359214/grado-gw200-review/",
+   "date": "2026-12-30"
+  },
+  "https://www.techradar.com/phones/google-pixel-phones/certain-google-pixel-phones-are-about-to-lose-a-big-camera-feature-and-youve-only-got-a-month-left-to-use-it-before-its-gone-for-good": {
+   "source": "TechRadar",
+   "title": "Certain Google Pixel phones are about to lose a big camera feature, and you've only got a month left to use it before it's gone for good",
+   "link": "https://www.techradar.com/phones/google-pixel-phones/certain-google-pixel-phones-are-about-to-lose-a-big-camera-feature-and-youve-only-got-a-month-left-to-use-it-before-its-gone-for-good",
+   "date": "2026-12-31"
+  },
+  "https://www.techradar.com/phones/robots-trypophobia-and-trump-2026-was-a-mix-of-weird-and-wonderful-phones-here-are-5-of-the-strangest-ranked": {
+   "source": "TechRadar",
+   "title": "5 weirdest phones of 2026 — from the Honor Robot Phone to the Trump Mobile T1",
+   "link": "https://www.techradar.com/phones/robots-trypophobia-and-trump-2026-was-a-mix-of-weird-and-wonderful-phones-here-are-5-of-the-strangest-ranked",
+   "date": "2026-12-30"
+  },
+  "https://www.techradar.com/pro/ai-has-changed-the-physics-of-cyber-lowering-the-bar-for-what-a-single-attacker-with-an-ai-agent-can-do-microsoft-reveals-rare-firsthand-look-at-the-tactics-used-by-hackers-to-get-ai-agents-to-sow-havoc-with-smarter-and-more-developed-cyberattacks": {
+   "source": "TechRadar",
+   "title": "'AI has changed the physics of cyber, lowering the bar for what a single attacker with an AI agent can do': Microsoft reveals 'rare firsthand look' at the tactics used by hackers to get AI agents to sow havoc with smarter and more developed cyberattacks",
+   "link": "https://www.techradar.com/pro/ai-has-changed-the-physics-of-cyber-lowering-the-bar-for-what-a-single-attacker-with-an-ai-agent-can-do-microsoft-reveals-rare-firsthand-look-at-the-tactics-used-by-hackers-to-get-ai-agents-to-sow-havoc-with-smarter-and-more-developed-cyberattacks",
+   "date": "2026-12-31"
+  },
+  "https://www.techradar.com/pro/security/cybersecurity-firms-are-turning-away-new-clients-as-surge-in-ai-powered-cyberattacks-pushes-them-to-capacity": {
+   "source": "TechRadar",
+   "title": "Cybersecurity firms are turning away new clients as surge in AI-powered cyberattacks pushes them to capacity",
+   "link": "https://www.techradar.com/pro/security/cybersecurity-firms-are-turning-away-new-clients-as-surge-in-ai-powered-cyberattacks-pushes-them-to-capacity",
+   "date": "2026-12-30"
+  },
+  "https://www.techradar.com/pro/security/thousands-of-iphones-infected-with-devious-new-malware-able-to-hide-server-addresses-in-logo-images": {
+   "source": "TechRadar",
+   "title": "Thousands of iPhones infected with devious new malware able to hide server addresses in logo images",
+   "link": "https://www.techradar.com/pro/security/thousands-of-iphones-infected-with-devious-new-malware-able-to-hide-server-addresses-in-logo-images",
+   "date": "2026-12-30"
+  },
+  "https://www.techradar.com/pro/security/12-year-old-bunkerbuster-linux-kernel-security-flaw-could-let-attackers-get-past-firewalls": {
+   "source": "TechRadar",
+   "title": "12-year-old 'BunkerBuster' Linux kernel security flaw could let attackers get past firewalls",
+   "link": "https://www.techradar.com/pro/security/12-year-old-bunkerbuster-linux-kernel-security-flaw-could-let-attackers-get-past-firewalls",
+   "date": "2026-12-30"
+  },
+  "https://www.techradar.com/pro/security/red-hat-takes-ansible-galaxy-down-following-suspected-security-breach": {
+   "source": "TechRadar",
+   "title": "Red Hat takes Ansible Galaxy down following suspected security breach",
+   "link": "https://www.techradar.com/pro/security/red-hat-takes-ansible-galaxy-down-following-suspected-security-breach",
+   "date": "2026-12-30"
+  },
+  "https://www.techradar.com/computing/websites-apps/my-jaw-physically-dropped-fake-5-star-google-maps-reviews-have-been-tricking-uk-tourists-into-visiting-a-manchester-puddle": {
+   "source": "TechRadar",
+   "title": "Fake Google Maps reviews trick UK tourists into visiting a 'puddle'",
+   "link": "https://www.techradar.com/computing/websites-apps/my-jaw-physically-dropped-fake-5-star-google-maps-reviews-have-been-tricking-uk-tourists-into-visiting-a-manchester-puddle",
+   "date": "2026-12-30"
+  },
+  "https://www.techradar.com/computing/email-messaging/i-ditched-google-and-chatgpt-for-proton-and-lumo-ai-in-2026-heres-why-i-wont-go-back": {
+   "source": "TechRadar",
+   "title": "I ditched Google and ChatGPT for Proton in 2026 — and I'm not going back",
+   "link": "https://www.techradar.com/computing/email-messaging/i-ditched-google-and-chatgpt-for-proton-and-lumo-ai-in-2026-heres-why-i-wont-go-back",
+   "date": "2026-12-30"
   }
  }
 }
