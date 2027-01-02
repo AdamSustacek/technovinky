@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "status": [
   "Živě.cz: CHYBA zakázáno v robots.txt",
   "Cnews.cz: 10",
@@ -39,6 +39,21 @@
      }
     ]
    }
+  },
+  "2027-01": {
+   "phone": {
+    "name": "Pixel 11",
+    "sources": 1,
+    "count": 1,
+    "links": [
+     {
+      "source": "TechRadar",
+      "title": "Google celebrates new year by pushing up the price of the Pixel 11",
+      "link": "https://www.techradar.com/phones/google-pixel-phones/happy-new-year-google-celebrates-by-pushing-up-the-price-of-the-pixel-11-worldwide-heres-how-much-youll-have-to-pay-now"
+     }
+    ]
+   },
+   "laptop": null
   }
  },
  "articles": {
@@ -1949,6 +1964,84 @@
    "title": "I used Notion to run my whole life in 2026 — here are 5 ways to get started",
    "link": "https://www.techradar.com/computing/websites-apps/i-used-notion-to-run-my-whole-life-in-2026-here-are-my-5-favorite-features-that-i-recommend-for-beginners",
    "date": "2026-12-31"
+  },
+  "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": {
+   "source": "The Verge",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "date": "2027-01-01"
+  },
+  "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike": {
+   "source": "The Verge",
+   "title": "Google raises Pixel 11 prices by up to $350",
+   "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+   "date": "2027-01-01"
+  },
+  "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": {
+   "source": "The Verge",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "date": "2027-01-01"
+  },
+  "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027": {
+   "source": "The Verge",
+   "title": "Meet the new tech laws of 2027",
+   "link": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "date": "2027-01-01"
+  },
+  "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect": {
+   "source": "The Verge",
+   "title": "What to expect at CES 2027",
+   "link": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+   "date": "2027-01-01"
+  },
+  "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/": {
+   "source": "Engadget",
+   "title": "Snap's $350 million settlement includes increased protections from online predators",
+   "link": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+   "date": "2027-01-02"
+  },
+  "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/": {
+   "source": "Engadget",
+   "title": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor",
+   "link": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/",
+   "date": "2027-01-01"
+  },
+  "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/": {
+   "source": "Engadget",
+   "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
+   "link": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+   "date": "2027-01-01"
+  },
+  "https://www.techradar.com/phones/5-phone-scams-to-watch-out-for-in-2027-and-how-to-spot-them": {
+   "source": "TechRadar",
+   "title": "5 common phone scams to watch out for in 2027",
+   "link": "https://www.techradar.com/phones/5-phone-scams-to-watch-out-for-in-2027-and-how-to-spot-them",
+   "date": "2027-01-01"
+  },
+  "https://www.techradar.com/phones/samsung-phones/5-features-the-samsung-galaxy-s27-ultra-needs-to-steal-from-the-competition": {
+   "source": "TechRadar",
+   "title": "5 features the Samsung Galaxy S27 Ultra needs to steal from the competition",
+   "link": "https://www.techradar.com/phones/samsung-phones/5-features-the-samsung-galaxy-s27-ultra-needs-to-steal-from-the-competition",
+   "date": "2027-01-01"
+  },
+  "https://www.techradar.com/phones/google-pixel-phones/happy-new-year-google-celebrates-by-pushing-up-the-price-of-the-pixel-11-worldwide-heres-how-much-youll-have-to-pay-now": {
+   "source": "TechRadar",
+   "title": "Google celebrates new year by pushing up the price of the Pixel 11",
+   "link": "https://www.techradar.com/phones/google-pixel-phones/happy-new-year-google-celebrates-by-pushing-up-the-price-of-the-pixel-11-worldwide-heres-how-much-youll-have-to-pay-now",
+   "date": "2027-01-01"
+  },
+  "https://www.techradar.com/pro/security/cloudflare-reveals-ai-hacking-surge-in-2026-saw-it-face-a-3-000-jump-in-cyberattack-response-calls": {
+   "source": "TechRadar",
+   "title": "Cloudflare reveals AI hacking surge in 2026 saw it face a 3,000% jump in cyberattack response calls — and protect 1,400+ election-related websites during the US midterms, blocking more than 16.4 billion malicious requests",
+   "link": "https://www.techradar.com/pro/security/cloudflare-reveals-ai-hacking-surge-in-2026-saw-it-face-a-3-000-jump-in-cyberattack-response-calls",
+   "date": "2027-01-02"
+  },
+  "https://www.techradar.com/pro/openais-gpt-6-3-astra-can-apparently-guess-what-youre-writing-simply-by-listening-to-the-sound-of-your-pen": {
+   "source": "TechRadar",
+   "title": "OpenAI's GPT-6.3 Astra can apparently guess what you're writing simply by listening to the sound of your pen",
+   "link": "https://www.techradar.com/pro/openais-gpt-6-3-astra-can-apparently-guess-what-youre-writing-simply-by-listening-to-the-sound-of-your-pen",
+   "date": "2027-01-01"
   }
  }
 }
